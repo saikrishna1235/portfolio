@@ -576,6 +576,148 @@ footer {
         overflow-y: auto;
     }
 }
+        
+/* Hire Me popup content */
+.hire-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.hire-intro {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.hire-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    opacity: 0.7;
+    margin-bottom: 8px;
+}
+
+.hire-intro h2 {
+    font-size: clamp(23px, 4vw, 32px);
+    margin: 0 0 10px;
+}
+
+.hire-intro p,
+.hire-card p,
+.hire-closing p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.hire-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.hire-card {
+    min-width: 0;
+    padding: 17px;
+    border: 1px solid var(--border-color, rgba(128,128,128,.2));
+    border-radius: 14px;
+    background: var(--card-bg, rgba(128,128,128,.06));
+}
+
+.hire-number {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    color: #9875ff;
+    margin-bottom: 7px;
+}
+
+.hire-card h3 {
+    font-size: 16px;
+    margin: 0 0 9px;
+}
+
+.hire-card p {
+    margin: 0 0 9px;
+}
+
+.hire-link {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #9875ff;
+    text-decoration: none;
+}
+
+.hire-link:hover {
+    text-decoration: underline;
+}
+
+.hire-closing {
+    margin-top: 16px;
+    padding: 17px;
+    border-radius: 14px;
+    text-align: center;
+    background: var(--card-bg, rgba(128,128,128,.08));
+}
+
+.hire-closing h3 {
+    margin: 0 0 7px;
+    font-size: 17px;
+}
+
+.hire-closing p {
+    margin: 0;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+    .hire-panel {
+        width: calc(100% - 24px);
+        max-width: 520px;
+        max-height: 88dvh;
+        padding: 18px;
+        overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .hire-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .hire-card {
+        padding: 14px;
+    }
+
+    .hire-intro {
+        margin-bottom: 15px;
+    }
+
+    .hire-card p,
+    .hire-intro p,
+    .hire-closing p {
+        font-size: 13px;
+    }
+
+    .hire-card h3 {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .hire-panel {
+        width: calc(100% - 16px);
+        padding: 13px;
+    }
+
+    .hire-card {
+        padding: 12px;
+    }
+}
+
     </style>
 </head>
 <body>
@@ -676,18 +818,108 @@ footer {
             >&times;</button>
         </div>
 
-        <div class="hire-panel-content">
-            <div class="hire-placeholder">
-                <span class="hire-placeholder-icon">🚀</span>
-                <strong>Something exciting is coming!</strong>
-                <p>
-                    This space is reserved for my professional
-                    introduction, strengths, achievements and
-                    reasons why I could be a great addition
-                    to your team.
-                </p>
-            </div>
+        
+<div class="hire-panel-content">
+    <div class="hire-content">
+
+        <div class="hire-intro">
+            <span class="hire-eyebrow">MY PROFILE · SOFTWARE DEVELOPMENT</span>
+            <h3>Building Applications. Solving Problems.</h3>
+            <p>
+                I enjoy turning ideas into working applications.
+                I bring hands-on project experience, a practical
+                learning mindset, and genuine enthusiasm for
+                software engineering.
+            </p>
         </div>
+
+        <div class="hire-grid">
+
+            <article class="hire-card">
+                <span class="hire-number">01</span>
+                <h3>Full-Stack Development</h3>
+                <p>
+                    Built and deployed a full-stack CRM platform
+                    using frontend technologies, backend services,
+                    and MongoDB. Hosted the frontend on Vercel
+                    and backend on Render.
+                </p>
+                <p>
+                    I understand frontend-backend communication,
+                    database integration, data flow, and API
+                    testing using Postman. I also use AI-assisted
+                    tools while learning and reviewing the
+                    underlying implementation.
+                </p>
+            </article>
+
+            <article class="hire-card">
+                <span class="hire-number">02</span>
+                <h3>Real-World Client Experience</h3>
+                <p>
+                    Played a major role in developing the
+                    APIS Healthcare website using TypeScript.
+                    Organized extensive client requirements
+                    into clear website sections and implemented
+                    changes based on feedback.
+                </p>
+                <p>
+                    Participated in client discussions, calls,
+                    and meetings. Also gained experience with
+                    GoDaddy domain management and website SEO.
+                </p>
+                <a href="https://apishealthcare.co.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="hire-link">
+                    Visit APIS Healthcare ↗
+                </a>
+            </article>
+
+            <article class="hire-card">
+                <span class="hire-number">03</span>
+                <h3>Personal Projects & Initiative</h3>
+                <p>
+                    Developed a DSA Trainer Sheet to organize
+                    and track my college target of 207 LeetCode
+                    problems. Built its interactive frontend
+                    using HTML, CSS, and JavaScript.
+                </p>
+                <p>
+                    I enjoy identifying problems, building
+                    useful tools, and developing applications
+                    beyond academic assignments.
+                </p>
+            </article>
+
+            <article class="hire-card">
+                <span class="hire-number">04</span>
+                <h3>My Developer Mindset</h3>
+                <p>
+                    I value problem-solving, clear communication,
+                    understanding requirements, accepting feedback,
+                    and continuously learning.
+                </p>
+                <p>
+                    I am eager to contribute to real projects,
+                    learn from experienced developers, and
+                    grow as a Software Engineer.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="hire-closing">
+            <h3>Let's Build Something Meaningful Together.</h3>
+            <p>
+                I bring curiosity, initiative, practical experience,
+                and the determination to turn ideas into useful software.
+            </p>
+        </div>
+
+    </div>
+</div>
+
     </div>
 </div>
 
