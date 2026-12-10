@@ -1,9 +1,10 @@
 {
   "home": {
     "name": "Koyyada Sai Krishna",
-    "role": "Software developer",
-    "description": "I am a Software Developer and Computer Science student passionate about building efficient, scalable, and user-friendly applications. I enjoy solving real-world problems using modern technologies and continuously improving my skills in web development and software engineering.",
-    "image": "images/Photo.png"
+    "role": "Software Developer",
+    "availability": "Open to Software Developer & Full-Stack Intern/Fresher Roles",
+    "description": "Computer Science (AI & ML) undergraduate with hands-on full-stack development experience, a live client production website (Next.js / TypeScript), and 3 completed industry & virtual internships. Passionate about building reliable, user-focused software.",
+    "image": "images/Photo-avatar.webp"
   },
   "resume": {
     "url": "docs/Koyyada Sai Krishna Resume.pdf",
@@ -14,53 +15,61 @@
     {
       "title": "Frontend",
       "level": "",
-      "description": "Crafting responsive, accessible, and performant user interfaces with modern frameworks and tooling.",
+      "description": "Crafting responsive, accessible, and SEO-friendly user interfaces with modern component frameworks.",
       "technologies": [
         "HTML5",
         "CSS3",
         "JavaScript",
+        "TypeScript",
         "React",
+        "Next.js",
+        "Tailwind CSS",
         "Bootstrap"
       ]
     },
     {
       "title": "Backend",
       "level": "",
-      "description": "Designing robust REST & GraphQL APIs, microservices, and server-side logic with industry‑standard languages.",
+      "description": "Designing REST APIs, role-based authentication flows, and server-side application logic.",
       "technologies": [
         "Node.js",
         "Express",
         "Python",
         "Django",
-        "Java"
+        "Java",
+        "JWT"
       ]
     },
     {
       "title": "Databases",
       "level": "",
-      "description": "Modeling, querying, and managing both relational and NoSQL databases for optimal data flow and integrity.",
+      "description": "Modeling, querying, and managing relational and NoSQL databases for data integrity and performance.",
       "technologies": [
         "MySQL",
-        "MongoDB"
+        "MongoDB",
+        "Mongoose"
       ]
     },
     {
-      "title": "Cloud",
+      "title": "Cloud & Tools",
       "level": "",
-      "description": "Deploying, scaling, and monitoring applications using cloud platforms and DevOps practices.",
+      "description": "Deploying, versioning, and testing full-stack web applications across modern cloud platforms.",
       "technologies": [
         "AWS",
         "Vercel",
+        "Render",
+        "Git & GitHub",
+        "Postman",
         "GitHub Actions"
       ]
     }
   ],
   "education": [
     {
-      "degree": "B.Tech in Computer Science",
+      "degree": "B.Tech in Computer Science Engineering (AI & ML)",
       "institution": "SR University, Warangal",
-      "year": "2022 - 2028",
-      "description": "Focus on data structures, algorithms, and Core Concepts. ",
+      "year": "2025 – 2028 (Expected April 2028)",
+      "description": "CGPA: 8.1/10. Coursework in Data Structures & Algorithms, Web Development, Database Systems, Operating Systems, Computer Networks, AI & ML, and Software Engineering.",
       "document": {
         "title": "Transcript / Memo",
         "url": "docs/SEM 2,1 and 2,2.pdf",
@@ -68,10 +77,10 @@
       }
     },
     {
-      "degree": "Diploma",
-      "institution": "Singareni Collieries Polytechnic College , Manchiral",
-      "year": "2022 - 2025",
-      "description": "Diploma Computer Science student with a strong academic record (CGPA 9.63), skilled in programming, databases, and web technologies, with hands-on project and lab experience. ",
+      "degree": "Diploma in Computer Science Engineering",
+      "institution": "Singareni Collieries Polytechnic College, Mancherial",
+      "year": "2022 – 2025",
+      "description": "CGPA: 9.63/10. Strong foundation in programming fundamentals, data structures, databases, and web technologies with hands-on lab and project experience.",
       "document": {
         "title": "Memo Document",
         "url": "docs/CONSOLIDATED_MEMORANDUM_MARKS_22161-cs-039.pdf",
@@ -79,10 +88,10 @@
       }
     },
     {
-      "degree": "High School",
-      "institution": "Radient High School , Manchiral",
+      "degree": "Secondary School Certificate (SSC)",
+      "institution": "Radiant High School, Mancherial",
       "year": "2022",
-      "description": "SSC graduate with an academic record (GPA 9.7), demonstrating strong fundamentals and consistent performance across subjects. ",
+      "description": "GPA: 9.7/10. Demonstrated strong analytical fundamentals and consistent academic performance across core subjects.",
       "document": {
         "title": "Memo Document",
         "url": "docs/certificates.pdf",
@@ -93,17 +102,18 @@
   "projects": [
     {
       "title": "APIS Healthcare Website",
-      "image": "images/APIS.png",
-      "description": "A modern, responsive healthcare and pharmaceutical training institute website developed using Next.js. Features dynamic course pages, SEO optimization, Google Search Console integration, XML sitemap, robots.txt, structured data (JSON-LD), WhatsApp enquiry integration, enrollment modal, responsive navigation, and a professional UI optimized for desktop and mobile devices.",
+      "badge": "Client Production",
+      "category": "Frontend",
+      "featured": true,
+      "image": "images/APIS.webp",
+      "description": "Production healthcare and pharmaceutical training institute website built with Next.js and TypeScript. Features dynamic course pages, SEO optimization, Google Search Console integration, XML sitemap, robots.txt, JSON-LD structured data, WhatsApp enquiry integration, and an enrollment modal.",
       "technologies": [
         "Next.js",
         "React",
         "TypeScript",
         "Tailwind CSS",
         "Vercel",
-        "Google Search Console",
-        "SEO",
-        "JSON-LD",
+        "SEO & JSON-LD",
         "WhatsApp API"
       ],
       "github": "https://github.com/saikrishna1235/apis-website",
@@ -111,59 +121,61 @@
     },
     {
       "title": "Manufacturing CRM System",
+      "badge": "Full-Stack MERN",
+      "category": "Full-Stack",
       "image": "images/p2.png",
-      "description": "Full-stack MERN-based CRM application designed for manufacturing businesses to manage leads, sales pipelines, customer workflows, and business analytics. Features JWT authentication, protected routes, lead management, status tracking, search & filters, revenue analytics dashboard, and interactive charts with a modern responsive UI.",
+      "description": "Full-stack MERN CRM platform for manufacturing businesses to manage leads, sales pipelines, customer workflows, and revenue analytics. Includes JWT authentication, protected routes, status tracking, search & filters, and interactive Recharts dashboards.",
       "technologies": [
         "React.js",
         "Node.js",
         "Express.js",
         "MongoDB Atlas",
-        "Mongoose",
-        "JWT Authentication",
+        "JWT Auth",
         "Tailwind CSS",
-        "Axios",
-        "Recharts",
-        "Vercel",
-        "Render"
+        "Recharts"
       ],
       "github": "https://github.com/saikrishna1235/manufacturing-crm-system",
       "live": "https://manufacturing-crm-system.vercel.app"
     },
     {
+      "title": "AI-Powered TGEAPCET College & Branch Predictor",
+      "badge": "Python & Data",
+      "category": "Python / AI",
+      "image": "images/AI.webp",
+      "description": "Personalized college and branch recommendation platform powered by historical TGEAPCET counselling cutoff data. Analyzes student rank, category, gender, and regional eligibility to classify Ambitious, Competitive, and Favorable options with evidence-based explanations.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Streamlit",
+        "Data Analysis"
+      ],
+      "github": "https://github.com/saikrishna1235/TGEAPCET-College-and-Branch-Admission-Predictor",
+      "live": "https://saikrishna1235-tgeapcet-college-and-branch-admission-app-y9xhze.streamlit.app/"
+    },
+    {
       "title": "Hospital Management System",
+      "badge": "Web App",
+      "category": "Frontend",
       "image": "images/hms.png",
-      "description": "Browser-based Hospital Management System for managing patients, doctors, appointments, FIFO queues, medical records, pharmacy inventory, billing, payments, and dashboard insights. Implements role-based access control and LocalStorage-based data persistence, with Git and GitHub used for feature-branch development, incremental commits, collaborative integration, and version control.",
+      "description": "Browser-based Hospital Management System for managing patients, doctors, appointments, FIFO queues, medical records, pharmacy inventory, billing, and dashboard insights with role-based access control and LocalStorage persistence.",
       "technologies": [
         "HTML5",
         "CSS3",
         "JavaScript",
         "LocalStorage",
         "Data Structures",
-        "Git",
-        "GitHub"
+        "Git & GitHub"
       ],
       "github": "https://github.com/saikrishna1235/hospital-management-system",
       "live": "https://hospital-management-system-hvokt2nta-k-sai-krishna-s-projects.vercel.app/pages/login.html"
     },
     {
-      "title": "AI-Powered TGEAPCET College and Branch Prediction Platform",
-      "image": "images/AI.png",
-      "description": "Developed a personalized college and branch recommendation platform using historical TGEAPCET counselling data. Analyzes student rank, category, gender, and regional eligibility to recommend suitable colleges and branches. Implements historical cutoff analysis and categorizes recommendations into Ambitious, Competitive, and Historically More Favorable options with evidence-based explanations.",
-      "technologies": [
-        "Python",
-        "Pandas",
-        "NumPy",
-        "Streamlit",
-        "Data Analysis",
-        "Historical Cutoff Analysis"
-      ],
-      "github": "https://github.com/saikrishna1235/TGEAPCET-College-and-Branch-Admission-Predictor",
-      "live": "https://saikrishna1235-tgeapcet-college-and-branch-admission-app-y9xhze.streamlit.app/"
-    },
-    {
       "title": "Assignment & Resource Management System (LMS)",
+      "badge": "Full-Stack MySQL",
+      "category": "Full-Stack",
       "image": "images/Screenshot (1253).png",
-      "description": "Built a full-stack LMS platform to manage assignments, resources, and course activities with role-based dashboards for students, teachers, and admins.",
+      "description": "Full-stack LMS platform to manage assignments, learning resources, and course activities with role-based dashboards for students, teachers, and administrators, secured with Bcrypt password hashing and input validation.",
       "technologies": [
         "HTML5",
         "CSS3",
@@ -172,13 +184,10 @@
         "Node.js",
         "Express.js",
         "MySQL",
-        "GitHub",
-        "VS Code",
-        "Postman",
-        "Bcrypt (Password Hashing), Input Validation"
+        "Bcrypt"
       ],
       "github": "https://github.com/saikrishna1235/ARMS-Assignment-and-resources-management-system-",
-      "live": "arms-assignment-and-resources-manag.vercel.app"
+      "live": "https://arms-assignment-and-resources-manag.vercel.app"
     }
   ],
   "certificates": {
@@ -197,11 +206,11 @@
         "name": "CCNA: Introduction to Networks",
         "platform": "Cisco Networking Academy",
         "date": "NOV-19-2025",
-        "code": "CCNA",
+        "code": "Credly Verified",
         "link": "https://www.credly.com/badges/708b2f59-a5e3-4ec0-a017-0501744471c3",
         "icon": "images/images.png",
         "certificate": "images/CCNAITNUpdated20251119-32-koxrm8.pdf",
-        "description": "Validates foundational networking knowledge including configuring switches and routers, understanding network protocols, IP addressing (IPv4 and IPv6), and troubleshooting connectivity in small networks."
+        "description": "Validates foundational networking knowledge including configuring switches and routers, understanding network protocols, IPv4/IPv6 addressing, and troubleshooting connectivity."
       },
       {
         "name": "Data Science Essentials with Python",
@@ -210,37 +219,37 @@
         "code": "f4ef9050-9fc2-4114-bef1-f86fa28ffe99",
         "icon": "images/images.png",
         "certificate": "images/Data_Science_Essentials_with_Python.pdf",
-        "description": "Successfully completed the Data Science Essentials with Python course offered by Networking Academy through the Cisco Networking Academy program, gaining foundational knowledge of data science concepts and Python."
+        "description": "Completed Data Science Essentials with Python through Cisco Networking Academy, covering core data science workflows, analysis, and Python programming."
       },
       {
         "name": "Introduction to Git and GitHub",
-        "platform": "Coursera",
+        "platform": "Coursera (Google)",
         "date": "OCT-08-2025",
-        "code": "GIT-GITHUB",
+        "code": "E8KKG1R26ZXA",
         "link": "https://coursera.org/verify/E8KKG1R26ZXA",
         "icon": "images/google.png",
         "certificate": "images/Introduction to Git and GitHub.pdf",
-        "description": "Validates foundational knowledge of Git and GitHub, including version control, repository management, branching, merging, collaboration workflows, and using GitHub for software development projects."
+        "description": "Validates knowledge of Git and GitHub, including version control, repository management, branching, merging, pull requests, and collaborative workflows."
       },
       {
         "name": "Python Development with ChatGPT: Fullstack App Development",
         "platform": "Coursera Project Network",
         "date": "OCT-30-2025",
-        "code": "PYTHON-CHATGPT",
+        "code": "57R5GK9BIHNA",
         "link": "https://coursera.org/verify/57R5GK9BIHNA",
         "icon": "images/coursera.png",
         "certificate": "images/Python Development with ChatGPT Fullstack App Development.pdf",
-        "description": "Validates practical skills in Python fullstack application development using ChatGPT assistance, including backend programming, application workflows, AI-assisted coding, and project-based software development."
+        "description": "Validates practical skills in Python full-stack application development, backend workflows, and structured project-based engineering."
       },
       {
         "name": "AWS Academy Graduate - Cloud Developing",
         "platform": "Amazon Web Services (AWS)",
         "date": "OCT-27-2025",
-        "code": "AWS-CLOUD-DEVELOPING",
+        "code": "Credly Verified",
         "link": "https://www.credly.com/go/8Olnw9Kp",
         "icon": "images/logo_0.png",
         "certificate": "images/AWS_Academy_Graduate___Cloud_Developing___Training_Badge_Badge20251027-29-s9eha3.pdf",
-        "description": "Validates practical skills in developing, deploying, and maintaining applications on AWS, including core services, cloud architecture, and hands-on experience with cloud-based development environments."
+        "description": "Validates practical skills in developing, deploying, and maintaining cloud applications on AWS using core services and cloud-native workflows."
       }
     ],
     "others": [
@@ -248,96 +257,91 @@
         "name": "AWS Academy Graduate - Cloud Foundations",
         "platform": "Amazon Web Services (AWS)",
         "date": "OCT-08-2025",
-        "code": "AWS-CF-FOUNDATIONS",
+        "code": "Credly Verified",
         "link": "https://www.credly.com/go/4Ac4Ca84",
         "icon": "images/logo_0.png",
         "certificate": "images/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20251008-31-hcx5b6.pdf",
-        "description": "Validates foundational knowledge of cloud computing concepts, AWS core services, security, architecture, pricing, and support, preparing learners for entry-level cloud roles."
+        "description": "Validates foundational knowledge of cloud computing concepts, AWS core services, security, architecture, pricing, and support."
       },
       {
         "name": "AWS Academy Graduate - Cloud Security Builder",
         "platform": "Amazon Web Services (AWS)",
         "date": "OCT-27-2025",
-        "code": "AWS-CLOUD-SECURITY",
+        "code": "Credly Verified",
         "link": "https://www.credly.com/go/Dwxie8ZQ",
         "icon": "images/logo_0.png",
         "certificate": "images/AWS_Academy_Graduate___Cloud_Security_Builder___Training_Badge_Badge20251028-31-8stg3i.pdf",
-        "description": "Validates foundational skills in cloud security on AWS, including identity and access management, data protection, network security, and implementing secure cloud architectures."
+        "description": "Validates foundational skills in cloud security on AWS, including IAM, data protection, network security, and secure cloud architectures."
       },
       {
         "name": "AWS Academy Graduate - Cloud Web Application Builder",
         "platform": "Amazon Web Services (AWS)",
         "date": "OCT-08-2025",
-        "code": "AWS-CLOUD-WEB",
+        "code": "Credly Verified",
         "link": "https://www.credly.com/go/Ybh72j5W",
         "icon": "images/logo_0.png",
         "certificate": "images/AWS_Academy_Graduate___Cloud_Web_Application_Builder___Training_Badge_Badge20251008-34-51tv8i.pdf",
-        "description": "Validates skills in building and deploying web applications on AWS, including using cloud services, managing application architecture, and implementing scalable and reliable web solutions."
+        "description": "Validates skills in building and deploying scalable, reliable web applications using AWS cloud services and architecture best practices."
       }
     ]
   },
   "contact": {
     "email": "saikrishnakoyyada20669@gmail.com",
     "phone": "+91 6303212628",
-    "location": "Warangal , Telangana , India",
+    "location": "Warangal, Telangana, India",
     "socials": {
-      "whatsapp": "https://wa.me/916303212628",
       "linkedin": "https://www.linkedin.com/in/saikrishna-koyyada-422923365/",
       "github": "https://github.com/saikrishna1235",
-      "leetcode": "https://leetcode.com/u/sai_krishna_39/"
+      "leetcode": "https://leetcode.com/u/sai_krishna_39/",
+      "whatsapp": "https://wa.me/916303212628"
     }
   },
   "internships": [
-  {
-    "role": "Software Developer Intern",
-    "company": "Yuga Yatra Retail (OPC) Private Limited",
-    "duration": "January 12, 2026 – March 12, 2026",
-    "location": "Remote",
-    "description": "Completed a two-month internship as a Software Developer Intern, gaining practical experience in website development and real-world project activities. Developed a dedicated Privacy Policy page for Freshin10, a grocery delivery platform, presenting important information about data collection, data usage, cookies, third-party sharing, data security, and user privacy rights. This experience strengthened my web development skills, improved my understanding of data privacy and transparency, and provided valuable exposure to professional development practices.",
-    "technologies": [
-      "Website Development",
-      "Privacy Policy",
-      "Cursor AI",
-      "Firebase Studio",
-      "AI Technologies",
-      "Canva",
-      "Google Workspace"
-    ],
-    "certificate": "docs/internship-certificate.png"
-  },
-  {
-    "role": "Industrial Trainee – IT Department",
-    "company": "The Singareni Collieries Company Limited (SCCL)",
-    "duration": "November 28, 2024 – May 17, 2025",
-    "location": "Onsite – General Manager Office (IT Department), Srirampur",
-    "description": "Successfully completed six months of industrial training at The Singareni Collieries Company Limited (SCCL), a Government Company. Gained practical exposure to troubleshooting various computer peripherals, understanding networking methods, working with computer hardware components, and exploring related software and server technologies. Developed a stronger understanding of IT infrastructure, hardware maintenance, network operations, and technical problem-solving in a professional industrial environment.",
-    "technologies": [
-      "Computer Hardware",
-      "Peripheral Troubleshooting",
-      "Computer Networking",
-      "Software Support",
-      "Server Technologies",
-      "IT Infrastructure"
-    ],
-    "certificate": "docs/SCCL-Industrial-Training-Certificate.pdf"
-  },
-  {
-    "role": "Python Fullstack Developer – Virtual Intern",
-    "company": "AICTE – EduSkills Virtual Internship Program",
-    "duration": "August 2026 – October 2026",
-    "location": "Virtual",
-    "description": "Successfully completed an 8-week Python Fullstack Developer Virtual Internship under the AICTE–EduSkills program. Followed a structured learning path covering frontend development with HTML, CSS, Bootstrap, JavaScript, and jQuery, followed by backend development using Python and Django. Gained practical knowledge of database management with MySQL, including database design and CRUD operations. Completed weekly assessments, assignments, and project-based learning activities to strengthen full-stack development skills.",
-    "technologies": [
-      "HTML",
-      "CSS",
-      "Bootstrap",
-      "JavaScript",
-      "jQuery",
-      "Python",
-      "Django",
-      "MySQL"
-    ],
-    "certificate": "docs/Python-Fullstack-Virtual-Internship-Certificate.pdf"
-  }
-]
+    {
+      "role": "Software Developer Intern",
+      "company": "Yuga Yatra Retail (OPC) Private Limited",
+      "duration": "January 12, 2026 – March 12, 2026",
+      "location": "Remote",
+      "description": "Completed a two-month Software Developer internship contributing to web development workflows. Built a structured, user-friendly Privacy Policy page for the Freshin10 grocery delivery platform covering data collection, cookies, third-party sharing, security, and user privacy rights.",
+      "technologies": [
+        "Web Development",
+        "Frontend UI",
+        "Data Privacy UX",
+        "Firebase Studio",
+        "Cursor AI"
+      ],
+      "certificate": "docs/internship-certificate.png"
+    },
+    {
+      "role": "Industrial Trainee – IT Department",
+      "company": "The Singareni Collieries Company Limited (SCCL)",
+      "duration": "November 28, 2024 – May 17, 2025",
+      "location": "Onsite – GM Office (IT Dept), Srirampur",
+      "description": "Completed six months of onsite industrial training at SCCL (a Government PSU). Gained practical experience troubleshooting hardware and peripherals, supporting enterprise networking operations, and working with server and software systems in an industrial IT environment.",
+      "technologies": [
+        "IT Infrastructure",
+        "Computer Networking",
+        "Server Support",
+        "Hardware Troubleshooting",
+        "Software Support"
+      ],
+      "certificate": "docs/SCCL-Industrial-Training-Certificate.pdf"
+    },
+    {
+      "role": "Python Fullstack Developer – Virtual Intern",
+      "company": "AICTE – EduSkills Virtual Internship Program",
+      "duration": "August 2026 – October 2026",
+      "location": "Virtual",
+      "description": "Completed an 8-week Python Fullstack Developer virtual internship covering responsive frontend development (HTML, CSS, Bootstrap, JavaScript, jQuery), backend development with Python and Django, and relational database design and CRUD operations in MySQL.",
+      "technologies": [
+        "Python",
+        "Django",
+        "MySQL",
+        "JavaScript",
+        "Bootstrap",
+        "HTML & CSS"
+      ],
+      "certificate": "docs/Python-Fullstack-Virtual-Internship-Certificate.pdf"
+    }
+  ]
 }

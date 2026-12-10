@@ -3,12 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dynamic Portfolio - Full-Stack Developer">
-    <title>Portfolio | SaiKrishna Koyyada</title>
+    <meta name="description" content="Koyyada Sai Krishna — Software Developer & Computer Science (AI & ML) student. Full-stack web development (Next.js, React, Node.js, Python), internships, live projects, and verified cloud/AI certifications.">
+    <meta property="og:title" content="Koyyada Sai Krishna | Software Developer Portfolio">
+    <meta property="og:description" content="Full-Stack Software Developer with live client production experience, 3 internships, deployed MERN & Python/AI projects, and Microsoft/AWS/Cisco certifications.">
+    <meta property="og:type" content="website">
+    <title>Koyyada Sai Krishna | Software Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -16,719 +19,333 @@
             --bg-primary: #f5f7fb;
             --bg-secondary: #ffffff;
             --bg-tertiary: #e9eef7;
-            --text-primary: #172033;
-            --text-secondary: #536078;
-            --text-tertiary: #8491a8;
-            --accent: #6757e8;
-            --accent-hover: #5142cf;
+            --text-primary: #131c31;
+            --text-secondary: #4a5770;
+            --text-tertiary: #73819a;
+            --accent: #5e4ae3;
+            --accent-hover: #4936cc;
             --accent-light: #eeecff;
             --border: #dce3ef;
             --card-bg: #ffffff;
-            --card-shadow: 0 8px 28px rgba(31, 43, 74, 0.07);
-            --card-shadow-hover: 0 14px 36px rgba(31, 43, 74, 0.13);
-            --modal-overlay: rgba(13, 19, 38, 0.78);
-            --tag-bg: #e8f8f6;
-            --tag-text: #087f78;
-            --timeline-line: #dce3ef;
+            --card-shadow: 0 6px 24px rgba(24, 35, 66, 0.06);
+            --card-shadow-hover: 0 14px 36px rgba(24, 35, 66, 0.12);
+            --modal-overlay: rgba(10, 15, 30, 0.84);
+            --tag-bg: #e7f6f4;
+            --tag-text: #0b736c;
+            --success-bg: #e8f8ef;
+            --success-text: #0f7a43;
+            --timeline-line: #d4deee;
             --input-bg: #f8faff;
-            --input-border: #dce3ef;
-            --input-focus: #6757e8;
-            --skill-card-bg: #ffffff;
-            --skill-card-hover: #f8faff;
-            --nav-bg: rgba(255,255,255,0.88);
-            --nav-shadow: 0 2px 14px rgba(31,43,74,0.06);
-            --footer-bg: #151b31;
+            --input-border: #d5dfee;
+            --nav-bg: rgba(255, 255, 255, 0.9);
+            --nav-shadow: 0 2px 14px rgba(24, 35, 66, 0.06);
+            --footer-bg: #131a2f;
             --footer-text: #c8d0e2;
-            --badge-bg: #eeecff;
-            --badge-text: #5142cf;
             --scrollbar-thumb: #aeb9ce;
             --scrollbar-track: #edf1f7;
         }
 
         [data-theme="dark"] {
-            --bg-primary: #101729;
-            --bg-secondary: #17223a;
-            --bg-tertiary: #202d49;
+            --bg-primary: #0e1526;
+            --bg-secondary: #152038;
+            --bg-tertiary: #1e2b47;
             --text-primary: #f2f5ff;
             --text-secondary: #c0cbe0;
-            --text-tertiary: #8795b2;
+            --text-tertiary: #8c9ab8;
             --accent: #8b7cff;
-            --accent-hover: #a99fff;
-            --accent-light: #29264f;
-            --border: #30405f;
-            --card-bg: #1a2741;
-            --card-shadow: 0 8px 28px rgba(0,0,0,0.22);
-            --card-shadow-hover: 0 14px 36px rgba(0,0,0,0.34);
-            --modal-overlay: rgba(3, 7, 18, 0.84);
-            --tag-bg: #153d46;
-            --tag-text: #65d6c8;
-            --timeline-line: #30405f;
-            --input-bg: #17223a;
-            --input-border: #30405f;
-            --input-focus: #8b7cff;
-            --skill-card-bg: #1a2741;
-            --skill-card-hover: #202d49;
-            --nav-bg: rgba(16,23,41,0.9);
-            --nav-shadow: 0 2px 16px rgba(0,0,0,0.24);
-            --footer-bg: #090f1e;
+            --accent-hover: #a599ff;
+            --accent-light: #26224a;
+            --border: #2c3b59;
+            --card-bg: #17233b;
+            --card-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+            --card-shadow-hover: 0 14px 36px rgba(0, 0, 0, 0.42);
+            --modal-overlay: rgba(4, 8, 18, 0.92);
+            --tag-bg: #143a42;
+            --tag-text: #6de0d2;
+            --success-bg: #123828;
+            --success-text: #5ee69c;
+            --timeline-line: #2f4061;
+            --input-bg: #131d33;
+            --input-border: #2f4061;
+            --nav-bg: rgba(14, 21, 38, 0.92);
+            --nav-shadow: 0 2px 16px rgba(0, 0, 0, 0.3);
+            --footer-bg: #080d1a;
             --footer-text: #aebbd4;
-            --badge-bg: #29264f;
-            --badge-text: #c0b8ff;
             --scrollbar-thumb: #465675;
-            --scrollbar-track: #17223a;
+            --scrollbar-track: #152038;
         }
 
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; scroll-padding-top: 80px; font-size: 16px; }
-        body { font-family: var(--font-family); background-color: var(--bg-primary); color: var(--text-primary); line-height: 1.6; transition: background-color 0.35s ease, color 0.35s ease; overflow-x: hidden; min-height: 100vh; }
+        html { scroll-behavior: smooth; scroll-padding-top: 78px; font-size: 16px; width: 100%; overflow-x: hidden; }
+        body { font-family: var(--font-family); background-color: var(--bg-primary); color: var(--text-primary); line-height: 1.6; transition: background-color 0.3s ease, color 0.3s ease; overflow-x: hidden; min-height: 100vh; }
         ::-webkit-scrollbar { width: 7px; }
         ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
         ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 10px; }
         ::selection { background: var(--accent); color: #fff; }
         img { max-width: 100%; height: auto; display: block; }
-        a { text-decoration: none; color: inherit; transition: color 0.25s ease; }
+        a { text-decoration: none; color: inherit; transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease; }
         ul { list-style: none; }
         button { cursor: pointer; font-family: var(--font-family); border: none; outline: none; background: none; }
+
+        .icon-svg { width: 16px; height: 16px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+        .icon-svg-sm { width: 14px; height: 14px; flex-shrink: 0; }
+        .icon-svg-lg { width: 18px; height: 18px; flex-shrink: 0; }
 
         .skip-link { position: absolute; top: -100px; left: 16px; background: var(--accent); color: #fff; padding: 8px 16px; border-radius: 0 0 6px 6px; z-index: 1000; font-weight: 600; font-size: 0.875rem; transition: top 0.3s ease; }
         .skip-link:focus { top: 0; }
 
+        /* Navbar */
         .navbar { position: sticky; top: 0; z-index: 100; background: var(--nav-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); box-shadow: var(--nav-shadow); padding: 0 24px; }
-        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
-        .nav-brand { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.5px; color: var(--text-primary); }
+        .nav-container { max-width: 1160px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+        .nav-brand { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.4px; color: var(--text-primary); white-space: nowrap; }
         .nav-brand span { color: var(--accent); }
-        .nav-links { display: flex; gap: 6px; align-items: center; }
-        .nav-links a { padding: 8px 14px; border-radius: 8px; font-weight: 500; font-size: 0.9rem; color: var(--text-secondary); transition: all 0.25s ease; }
-        .nav-links a:hover, .nav-links a:focus-visible { color: var(--accent); background: var(--accent-light); }
+        .nav-links { display: flex; gap: 4px; align-items: center; }
+        .nav-links a { padding: 7px 12px; border-radius: 8px; font-weight: 500; font-size: 0.875rem; color: var(--text-secondary); white-space: nowrap; }
+        .nav-links a:hover, .nav-links a:focus-visible, .nav-links a.active { color: var(--accent); background: var(--accent-light); font-weight: 600; }
         .nav-actions { display: flex; align-items: center; gap: 8px; }
-        .theme-toggle { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--text-secondary); background: var(--bg-tertiary); flex-shrink: 0; transition: all 0.3s; }
-        .theme-toggle:hover { color: var(--accent); background: var(--accent-light); transform: rotate(20deg); }
-        .hamburger { display: none; width: 40px; height: 40px; border-radius: 8px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: var(--bg-tertiary); z-index: 101; }
-        .hamburger span { display: block; width: 20px; height: 2px; background: var(--text-primary); border-radius: 2px; transition: all 0.3s; }
+        .theme-toggle { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); background: var(--bg-tertiary); flex-shrink: 0; transition: all 0.25s; }
+        .theme-toggle:hover { color: var(--accent); background: var(--accent-light); transform: rotate(15deg); }
+        .hamburger { display: none; width: 38px; height: 38px; border-radius: 8px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: var(--bg-tertiary); z-index: 102; }
+        .hamburger span { display: block; width: 19px; height: 2px; background: var(--text-primary); border-radius: 2px; transition: all 0.25s; }
         .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
         .hamburger.active span:nth-child(2) { opacity: 0; }
         .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-        .section { padding: 48px 24px; max-width: 1200px; margin: 0 auto; }
-        .section-header { text-align: center; margin-bottom: 32px; }
-        .section-header h2 { font-size: 1.8rem; font-weight: 800; letter-spacing: -1px; position: relative; display: inline-block; }
-        .section-header h2::after { content: ''; position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); width: 40px; height: 3px; background: var(--accent); border-radius: 3px; }
+        /* Sections */
+        .section { padding: 44px 24px; max-width: 1160px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: 30px; }
+        .section-eyebrow { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+        .section-header h2 { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.7px; position: relative; display: inline-block; }
+        .section-header h2::after { content: ''; position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); width: 42px; height: 3px; background: var(--accent); border-radius: 3px; }
+        .section-subtitle { color: var(--text-secondary); font-size: 0.92rem; max-width: 600px; margin: 16px auto 0; }
 
-        /* Home */
-        #home-section .home-container { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; justify-content: center; }
-        .home-image-wrapper { flex-shrink: 0; width: 180px; height: 180px; border-radius: 50%; overflow: hidden; border: 4px solid var(--accent); box-shadow: 0 0 0 8px var(--accent-light); background: var(--bg-tertiary); }
-        .home-image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+        /* Hero */
+        #home-section { padding-top: 40px; padding-bottom: 24px; }
+        .home-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 36px; box-shadow: var(--card-shadow); display: flex; align-items: center; gap: 40px; }
+        .home-image-wrapper { flex-shrink: 0; width: 185px; height: 185px; border-radius: 50%; overflow: hidden; border: 4px solid var(--accent); box-shadow: 0 0 0 8px var(--accent-light); background: var(--bg-tertiary); }
+        .home-image-wrapper img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
         .home-image-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; font-weight: 800; color: var(--accent); background: var(--accent-light); }
-        .home-text { flex: 1; min-width: 280px; }
-        .home-text .greeting { font-size: 0.9rem; font-weight: 600; color: var(--accent); letter-spacing: 1px; text-transform: uppercase; }
-        .home-text h1 { font-size: 2.4rem; font-weight: 900; letter-spacing: -1px; line-height: 1.1; margin: 4px 0 8px; }
-        .home-text .role { font-size: 1rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 12px; }
-        .home-text .description { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; max-width: 500px; }
-        .home-cta { display: inline-block; margin-top: 18px; padding: 10px 24px; background: var(--accent); color: #fff; border-radius: 50px; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; }
-        .home-cta:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(59,130,246,0.35); }
+        .home-text { flex: 1; min-width: 0; }
+        .availability-pill { display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; background: var(--success-bg); color: var(--success-text); font-size: 0.76rem; font-weight: 700; margin-bottom: 12px; }
+        .availability-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px rgba(15, 122, 67, 0.2); }
+        .home-text h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); font-weight: 900; letter-spacing: -1px; line-height: 1.12; margin-bottom: 6px; }
+        .home-text .role { font-size: 1.05rem; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
+        .home-text .description { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.65; max-width: 640px; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; align-items: center; }
+        .btn-primary, .btn-secondary, .btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 0.875rem; transition: all 0.2s ease; }
+        .btn-primary { background: var(--accent); color: #fff; border: 1px solid var(--accent); box-shadow: 0 4px 14px rgba(94, 74, 227, 0.26); }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(94, 74, 227, 0.34); }
+        .btn-secondary { background: var(--bg-tertiary); color: var(--text-primary); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+        .btn-ghost { background: var(--accent-light); color: var(--accent); border: 1px solid transparent; }
+        .btn-ghost:hover { background: var(--accent); color: #fff; transform: translateY(-2px); }
+        .hero-socials { display: flex; align-items: center; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+        .hero-social-pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 8px; font-size: 0.78rem; font-weight: 600; color: var(--text-secondary); background: var(--bg-primary); border: 1px solid var(--border); }
+        .hero-social-pill:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
 
-        /* Resume Block */
-        .resume-block { text-align: center; padding: 24px 24px 32px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 24px; box-shadow: var(--card-shadow); max-width: 600px; margin-left: auto; margin-right: auto; }
-        .resume-block h3 { font-weight: 700; font-size: 1.2rem; margin-bottom: 12px; }
-        .resume-block .resume-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-        .resume-btn { padding: 10px 22px; border-radius: 8px; font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px; transition: all 0.3s; border: 1px solid var(--border); background: var(--bg-tertiary); color: var(--text-primary); }
-        .resume-btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-        .resume-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-        .resume-btn.primary:hover { background: var(--accent-hover); }
+        /* Impact Highlights Strip */
+        .highlights-section { padding: 8px 24px 24px; max-width: 1160px; margin: 0 auto; }
+        .highlights-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+        .highlight-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; box-shadow: var(--card-shadow); display: flex; flex-direction: column; gap: 4px; }
+        .highlight-value { font-size: 1.45rem; font-weight: 800; color: var(--accent); letter-spacing: -0.5px; line-height: 1.2; }
+        .highlight-label { font-size: 0.84rem; font-weight: 700; color: var(--text-primary); }
+        .highlight-sub { font-size: 0.76rem; color: var(--text-tertiary); }
 
-        /* Tabs */
-        .tab-buttons { display: flex; justify-content: center; gap: 4px; margin-bottom: 24px; flex-wrap: wrap; }
-        .tab-btn { padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 0.85rem; background: var(--bg-tertiary); color: var(--text-secondary); transition: all 0.25s; border: 1px solid transparent; }
-        .tab-btn:hover { background: var(--accent-light); color: var(--accent); }
-        .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 4px 14px rgba(59,130,246,0.3); }
-        .tab-content-wrapper { position: relative; }
-        .tab-pane { display: none; animation: fadeInUp 0.35s ease; }
-        .tab-pane.active { display: block; }
-        @keyframes fadeInUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+        /* Filter Pills */
+        .filter-bar { display: flex; justify-content: center; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+        .filter-pill { padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 0.82rem; background: var(--bg-tertiary); color: var(--text-secondary); border: 1px solid transparent; transition: all 0.2s; }
+        .filter-pill:hover { background: var(--accent-light); color: var(--accent); }
+        .filter-pill.active { background: var(--accent); color: #fff; box-shadow: 0 4px 12px rgba(94, 74, 227, 0.25); }
 
-        /* Skills */
-        .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-        .skill-card { background: var(--skill-card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 24px; box-shadow: var(--card-shadow); transition: all 0.3s; }
-        .skill-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-3px); border-color: var(--accent); }
-        .skill-card-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-        .skill-card-title { font-weight: 700; font-size: 1.1rem; }
-        .skill-description { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 14px; }
-        .skill-tech-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-        .skill-tech-tag { font-size: 0.7rem; font-weight: 600; padding: 3px 10px; border-radius: 20px; background: var(--tag-bg); color: var(--tag-text); }
-
-        /* Education Timeline */
-        .timeline { position: relative; padding-left: 24px; max-width: 700px; margin: 0 auto; }
-        .timeline::before { content: ''; position: absolute; left: 10px; top: 0; bottom: 0; width: 2px; background: var(--timeline-line); }
-        .timeline-item { position: relative; margin-bottom: 32px; padding-left: 28px; }
-        .timeline-item::before { content: ''; position: absolute; left: -18px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg-primary); box-shadow: 0 0 0 3px var(--accent-light); z-index: 2; }
-        .timeline-degree { font-weight: 700; font-size: 1rem; }
-        .timeline-institution { font-weight: 500; color: var(--accent); font-size: 0.85rem; }
-        .timeline-year { display: inline-block; font-size: 0.75rem; color: var(--text-tertiary); background: var(--bg-tertiary); padding: 2px 10px; border-radius: 20px; margin: 4px 0; }
-        .timeline-desc { font-size: 0.85rem; color: var(--text-secondary); margin-top: 4px; }
-        .memo-btn { display: inline-block; margin-top: 8px; padding: 5px 14px; background: var(--accent-light); color: var(--accent); border-radius: 8px; font-weight: 600; font-size: 0.75rem; transition: all 0.25s; }
-        .memo-btn:hover { background: var(--accent); color: #fff; }
+        /* Internships */
+        .internships-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+        .internship-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 22px; box-shadow: var(--card-shadow); transition: all 0.25s; display: flex; flex-direction: column; }
+        .internship-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--card-shadow-hover); }
+        .internship-card h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 4px; }
+        .internship-company { color: var(--accent); font-size: 0.86rem; font-weight: 700; }
+        .internship-meta { color: var(--text-tertiary); font-size: 0.76rem; margin: 8px 0 10px; }
+        .internship-card p { color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; }
+        .internship-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+        .internship-tag { background: var(--tag-bg); color: var(--tag-text); border-radius: 20px; padding: 3px 10px; font-size: 0.7rem; font-weight: 600; }
+        .internship-actions { margin-top: auto; padding-top: 16px; }
 
         /* Projects */
-        .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
-        .project-card { background: var(--card-bg); border-radius: 14px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--card-shadow); transition: all 0.35s; }
+        .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+        .project-card { background: var(--card-bg); border-radius: 14px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--card-shadow); transition: all 0.3s; display: flex; flex-direction: column; }
         .project-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-4px); border-color: var(--accent); }
-        .project-card-image { width: 100%; height: 180px; background: var(--bg-tertiary); overflow: hidden; }
-        .project-card-image img { width: 100%; height: 100%; object-fit: cover; }
-        .img-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: var(--text-tertiary); }
-        .project-card-body { padding: 20px; }
-        .project-card-body h3 { font-weight: 700; font-size: 1rem; margin-bottom: 6px; }
-        .project-card-body p { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.6; }
-        .project-duration { display: inline-block; font-size: 0.75rem; font-weight: 600; color: var(--accent); background: var(--accent-light); padding: 2px 10px; border-radius: 20px; margin-bottom: 10px; }
-        .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+        .project-card.featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.05fr 1fr; }
+        .project-card-image { width: 100%; height: 210px; background: var(--bg-tertiary); overflow: hidden; position: relative; }
+        .project-card.featured .project-card-image { height: 100%; min-height: 270px; }
+        .project-card-image img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+        .project-badge { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; background: rgba(19, 28, 49, 0.84); color: #fff; backdrop-filter: blur(6px); }
+        .img-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-tertiary); }
+        .project-card-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+        .project-card-body h3 { font-weight: 800; font-size: 1.08rem; margin-bottom: 8px; }
+        .project-card-body p { font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 14px; line-height: 1.6; }
+        .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
         .project-tag { font-size: 0.7rem; font-weight: 600; padding: 3px 10px; border-radius: 20px; background: var(--tag-bg); color: var(--tag-text); }
-        .project-links { display: flex; gap: 8px; flex-wrap: wrap; }
-        .project-btn { display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; border-radius: 8px; font-weight: 600; font-size: 0.75rem; transition: all 0.3s; border: 1px solid var(--border); background: var(--bg-tertiary); color: var(--text-secondary); }
-        .project-btn.github { background: #24292e; color: #fff; border-color: #24292e; }
+        .project-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; }
+        .project-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; font-weight: 600; font-size: 0.78rem; transition: all 0.25s; border: 1px solid var(--border); background: var(--bg-tertiary); color: var(--text-primary); }
+        .project-btn.github { background: #1f242c; color: #fff; border-color: #1f242c; }
         .project-btn.live { background: var(--accent); color: #fff; border-color: var(--accent); }
         .project-btn:hover { transform: translateY(-2px); }
         .project-btn.github:hover { background: #000; }
         .project-btn.live:hover { background: var(--accent-hover); }
 
+        /* Skills */
+        .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+        .skill-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 22px; box-shadow: var(--card-shadow); transition: all 0.25s; }
+        .skill-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-3px); border-color: var(--accent); }
+        .skill-card-title { font-weight: 700; font-size: 1.06rem; margin-bottom: 8px; display: block; }
+        .skill-description { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 14px; }
+        .skill-tech-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+        .skill-tech-tag { font-size: 0.74rem; font-weight: 600; padding: 4px 11px; border-radius: 20px; background: var(--tag-bg); color: var(--tag-text); }
+
         /* Certificates */
-        .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
-        .cert-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 18px; box-shadow: var(--card-shadow); display: flex; gap: 12px; align-items: flex-start; }
-        .cert-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-2px); border-color: var(--accent); }
-        .cert-icon { width: 46px; height: 46px; border-radius: 10px; overflow: hidden; background: var(--bg-tertiary); flex-shrink: 0; }
+        .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+        .cert-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--card-shadow); display: flex; gap: 14px; align-items: flex-start; transition: all 0.25s; }
+        .cert-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-3px); border-color: var(--accent); }
+        .cert-icon { width: 46px; height: 46px; border-radius: 10px; overflow: hidden; background: var(--bg-tertiary); flex-shrink: 0; border: 1px solid var(--border); }
         .cert-icon img { width: 100%; height: 100%; object-fit: cover; }
-        .icon-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; background: var(--accent-light); color: var(--accent); }
-        .cert-info h4 { font-weight: 700; font-size: 0.9rem; }
-        .cert-platform { font-size: 0.75rem; color: var(--accent); font-weight: 600; }
-        .cert-date { font-size: 0.7rem; color: var(--text-tertiary); margin-right: 6px; }
-        .cert-code { font-size: 0.65rem; background: var(--bg-tertiary); padding: 2px 6px; border-radius: 10px; font-family: monospace; }
-        .cert-desc { font-size: 0.78rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.5; }
-        .cert-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 8px; }
-        .cert-verify-link { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--accent); }
-        .cert-view-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: 700; transition: all .25s; }
+        .icon-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; font-weight: 700; background: var(--accent-light); color: var(--accent); }
+        .cert-info { flex: 1; min-width: 0; display: flex; flex-direction: column; height: 100%; }
+        .cert-info h4 { font-weight: 700; font-size: 0.93rem; line-height: 1.35; }
+        .cert-platform { font-size: 0.78rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
+        .cert-meta-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+        .cert-date { font-size: 0.72rem; color: var(--text-tertiary); }
+        .cert-code { font-size: 0.68rem; background: var(--bg-tertiary); color: var(--text-secondary); padding: 2px 7px; border-radius: 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+        .cert-desc { font-size: 0.8rem; color: var(--text-secondary); margin-top: 8px; line-height: 1.5; }
+        .cert-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: auto; padding-top: 12px; }
+        .cert-view-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 0.76rem; font-weight: 700; transition: all 0.2s; }
         .cert-view-btn:hover { background: var(--accent-hover); transform: translateY(-2px); }
-        .internships-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
-        .internship-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 22px; box-shadow: var(--card-shadow); transition: .3s; }
-        .internship-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--card-shadow-hover); }
-        .internship-card h3 { font-size: 1rem; margin-bottom: 5px; }
-        .internship-company { color: var(--accent); font-size: .85rem; font-weight: 700; }
-        .internship-meta { color: var(--text-tertiary); font-size: .75rem; margin: 8px 0; }
-        .internship-card p { color: var(--text-secondary); font-size: .85rem; }
-        .internship-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-        .internship-tag { background: var(--tag-bg); color: var(--tag-text); border-radius: 20px; padding: 3px 10px; font-size: .7rem; font-weight: 600; }
-        .empty-state { text-align: center; color: var(--text-secondary); background: var(--card-bg); border: 1px dashed var(--border); border-radius: 14px; padding: 28px; }
+        .cert-verify-link { display: inline-flex; align-items: center; gap: 4px; font-size: 0.78rem; font-weight: 700; color: var(--accent); }
+        .cert-verify-link:hover { text-decoration: underline; }
+
+        /* Education Timeline */
+        .timeline { position: relative; padding-left: 24px; max-width: 760px; margin: 0 auto; }
+        .timeline::before { content: ''; position: absolute; left: 10px; top: 0; bottom: 0; width: 2px; background: var(--timeline-line); }
+        .timeline-item { position: relative; margin-bottom: 24px; padding: 18px 20px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--card-shadow); margin-left: 16px; }
+        .timeline-item::before { content: ''; position: absolute; left: -37px; top: 22px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg-primary); box-shadow: 0 0 0 3px var(--accent-light); z-index: 2; }
+        .timeline-degree { font-weight: 700; font-size: 1rem; }
+        .timeline-institution { font-weight: 600; color: var(--accent); font-size: 0.86rem; margin-top: 2px; }
+        .timeline-year { display: inline-block; font-size: 0.74rem; font-weight: 600; color: var(--text-tertiary); background: var(--bg-tertiary); padding: 2px 10px; border-radius: 20px; margin: 6px 0; }
+        .timeline-desc { font-size: 0.85rem; color: var(--text-secondary); margin-top: 4px; line-height: 1.55; }
+        .memo-btn { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 6px 13px; background: var(--accent-light); color: var(--accent); border-radius: 8px; font-weight: 600; font-size: 0.76rem; transition: all 0.2s; }
+        .memo-btn:hover { background: var(--accent); color: #fff; }
 
         /* Contact */
-        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
-        .contact-info-card, .contact-form-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 24px; box-shadow: var(--card-shadow); }
-        .contact-info-card h3, .contact-form-card h3 { font-weight: 700; font-size: 1.1rem; margin-bottom: 14px; }
-        .contact-detail { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 0.9rem; color: var(--text-secondary); }
-        .detail-icon { width: 34px; height: 34px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-        .social-links { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
-        .social-link { width: 38px; height: 38px; border-radius: 50%; background: var(--bg-tertiary); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; transition: all 0.3s; }
-        .social-link:hover { background: var(--accent); color: #fff; transform: translateY(-3px); }
-        .form-group { margin-bottom: 12px; }
-        .form-group label { display: block; font-weight: 600; font-size: 0.8rem; margin-bottom: 4px; color: var(--text-secondary); }
-        .form-group input, .form-group textarea { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--input-border); background: var(--input-bg); color: var(--text-primary); }
-        .submit-btn { width: 100%; padding: 10px; background: var(--accent); color: #fff; border-radius: 10px; font-weight: 700; }
+        .contact-container { display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; align-items: stretch; }
+        .contact-info-card, .contact-form-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 26px; box-shadow: var(--card-shadow); }
+        .contact-info-card h3, .contact-form-card h3 { font-weight: 700; font-size: 1.12rem; margin-bottom: 14px; }
+        .contact-detail { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 0.9rem; color: var(--text-secondary); flex-wrap: wrap; }
+        .contact-detail a:hover { color: var(--accent); text-decoration: underline; }
+        .detail-icon { width: 36px; height: 36px; border-radius: 50%; background: var(--accent-light); color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .copy-email-btn { padding: 3px 9px; border-radius: 6px; font-size: 0.72rem; font-weight: 600; background: var(--bg-tertiary); color: var(--text-secondary); border: 1px solid var(--border); transition: all 0.2s; }
+        .copy-email-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .social-links { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+        .social-link { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 10px; background: var(--bg-tertiary); color: var(--text-primary); font-weight: 600; font-size: 0.8rem; transition: all 0.2s; }
+        .social-link:hover { background: var(--accent); color: #fff; transform: translateY(-2px); }
+        .form-group { margin-bottom: 14px; }
+        .form-group label { display: block; font-weight: 600; font-size: 0.8rem; margin-bottom: 5px; color: var(--text-secondary); }
+        .form-group input, .form-group textarea { width: 100%; padding: 10px 13px; border-radius: 10px; border: 1.5px solid var(--input-border); background: var(--input-bg); color: var(--text-primary); font-family: inherit; font-size: 0.9rem; transition: border-color 0.2s; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
+        .submit-btn { width: 100%; padding: 11px 16px; background: var(--accent); color: #fff; border-radius: 10px; font-weight: 700; font-size: 0.9rem; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: background-color 0.2s; }
+        .submit-btn:hover { background: var(--accent-hover); }
+        .submit-btn:disabled { opacity: 0.7; cursor: wait; }
+        .form-status { margin-top: 12px; padding: 10px 12px; border-radius: 10px; font-size: 0.84rem; font-weight: 600; display: none; }
+        .form-status.success { display: block; background: var(--success-bg); color: var(--success-text); }
+        .form-status.error { display: block; background: #fee2e2; color: #b91c1c; }
 
         /* Footer */
-        .site-footer { background: var(--footer-bg); color: var(--footer-text); padding: 32px 24px; text-align: center; }
-        .footer-container { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+        .site-footer { background: var(--footer-bg); color: var(--footer-text); padding: 32px 24px; text-align: center; margin-top: 24px; }
+        .footer-container { max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
         .footer-name { font-weight: 700; font-size: 1rem; color: #fff; }
         .footer-socials { display: flex; gap: 10px; }
-        .footer-socials a { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; color: #cbd5e1; }
+        .footer-socials a { width: 34px; height: 34px; border-radius: 50%; background: rgba(255, 255, 255, 0.1); display: flex; align-items: center; justify-content: center; color: #cbd5e1; }
         .footer-socials a:hover { background: var(--accent); color: #fff; }
-        .footer-copy { font-size: 0.75rem; color: #64748b; }
+        .footer-copy { font-size: 0.76rem; color: #8c9ab8; }
 
-        /* Modal */
-        .modal-overlay { position: fixed; inset: 0; z-index: 200; background: var(--modal-overlay); display: flex; align-items: center; justify-content: center; padding: 24px; opacity: 0; pointer-events: none; transition: opacity 0.35s; }
-        .modal-overlay.active { opacity: 1; pointer-events: all; }
-        .modal { background: var(--card-bg); border-radius: 16px; max-width: 800px; width: 100%; max-height: 85vh; overflow-y: auto; padding: 28px; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,0.3); animation: modalIn 0.4s ease; }
-        @keyframes modalIn { from { transform: translateY(40px) scale(0.94); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }
-        .modal-close { position: sticky; top: 0; float: right; width: 32px; height: 32px; border-radius: 50%; background: var(--bg-tertiary); font-size: 1rem; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); }
-        .modal-close:hover { background: #ef4444; color: #fff; }
-        .document-viewer { width: 100%; height: 65vh; border: 1px solid var(--border); border-radius: 8px; margin-top: 12px; background: #fff; }
-        .certificate-image-viewer { display: block; max-width: 100%; max-height: 68vh; object-fit: contain; margin: 12px auto 0; border-radius: 8px; }
-        .viewer-note { color: var(--text-secondary); padding: 22px; background: var(--bg-tertiary); border-radius: 10px; margin-top: 12px; }
-        .document-download { display: inline-block; margin-top: 12px; padding: 8px 18px; background: var(--accent); color: #fff; border-radius: 8px; font-weight: 600; }
-
-        .back-to-top { position: fixed; bottom: 24px; right: 24px; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; z-index: 50; opacity: 0; pointer-events: none; transition: all 0.35s; transform: translateY(12px); }
+        /* Back to top */
+        .back-to-top { position: fixed; bottom: 24px; right: 24px; width: 42px; height: 42px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 1.15rem; display: flex; align-items: center; justify-content: center; z-index: 90; opacity: 0; pointer-events: none; transition: all 0.3s; transform: translateY(12px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2); }
         .back-to-top.visible { opacity: 1; pointer-events: all; transform: translateY(0); }
 
+        /* Why Should You Hire Me - Floating CTA (desktop only to prevent mobile overlap) */
+        .hire-me-float { position: fixed; right: 24px; bottom: 78px; z-index: 90; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 18px; border-radius: 999px; color: #fff; background: linear-gradient(120deg, #5e4ae3, #8b5cf6, #5e4ae3); background-size: 200% 200%; font-size: 0.82rem; font-weight: 700; box-shadow: 0 8px 24px rgba(94, 74, 227, 0.36); animation: hireGradient 5s ease infinite; transition: transform 0.25s, box-shadow 0.25s, opacity 0.2s; }
+        .hire-me-float:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(94, 74, 227, 0.48); }
+        body.modal-open .hire-me-float { opacity: 0; pointer-events: none; }
+        @keyframes hireGradient { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+        /* Hire Me Modal (fully opaque panel so background text never bleeds through) */
+        .hire-overlay { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center; padding: 20px; background: var(--modal-overlay); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.18s ease, visibility 0.18s ease; }
+        .hire-overlay.active { opacity: 1; visibility: visible; pointer-events: auto; }
+        .hire-panel { position: relative; width: 100%; max-width: 700px; max-height: 86vh; overflow-y: auto; padding: 28px; border: 1px solid var(--border); border-radius: 20px; background-color: var(--card-bg); color: var(--text-primary); box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45); transform: translateY(12px) scale(0.98); opacity: 1; transition: transform 0.2s cubic-bezier(.2, .8, .2, 1); }
+        .hire-overlay.active .hire-panel { transform: translateY(0) scale(1); }
+        [data-theme="dark"] .hire-panel { background-color: #17233b; }
+        .hire-panel-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+        .hire-panel-title { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.4px; }
+        .hire-panel-title span { color: var(--accent); }
+        .hire-close { flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--bg-tertiary); color: var(--text-primary); font-size: 1.4rem; display: flex; align-items: center; justify-content: center; transition: 0.2s; }
+        .hire-close:hover { background: #ef4444; color: #fff; }
+        .hire-panel-content { padding-top: 20px; color: var(--text-secondary); line-height: 1.65; }
+        .hire-intro { text-align: center; margin-bottom: 20px; }
+        .hire-eyebrow { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; color: var(--accent); margin-bottom: 6px; }
+        .hire-intro h3 { font-size: 1.25rem; color: var(--text-primary); margin-bottom: 8px; }
+        .hire-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+        .hire-card { padding: 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-primary); }
+        .hire-number { display: inline-block; font-size: 12px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+        .hire-card h4 { font-size: 0.96rem; color: var(--text-primary); margin-bottom: 6px; }
+        .hire-card p { font-size: 0.84rem; line-height: 1.55; margin-bottom: 8px; }
+        .hire-link { display: inline-block; font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+        .hire-link:hover { text-decoration: underline; }
+        .hire-closing { margin-top: 16px; padding: 16px; border-radius: 14px; text-align: center; background: var(--accent-light); color: var(--text-primary); }
+        .hire-closing h4 { margin-bottom: 4px; font-size: 1rem; }
+        .hire-closing p { font-size: 0.86rem; color: var(--text-secondary); }
+
+        @media (max-width: 960px) {
+            .internships-grid { grid-template-columns: 1fr; }
+            .highlights-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .project-card.featured { grid-template-columns: 1fr; }
+            .project-card.featured .project-card-image { min-height: 200px; height: 210px; }
+        }
+
         @media (max-width: 768px) {
-            .nav-links { position: fixed; top: 0; right: -100%; width: 260px; height: 100vh; background: var(--card-bg); flex-direction: column; padding: 80px 24px 24px; gap: 2px; box-shadow: -4px 0 24px rgba(0,0,0,0.15); transition: right 0.35s; z-index: 99; }
+            .nav-links { position: fixed; top: 0; right: -100%; width: 260px; height: 100vh; background: var(--card-bg); flex-direction: column; align-items: stretch; padding: 78px 20px 24px; gap: 4px; box-shadow: -4px 0 24px rgba(0, 0, 0, 0.18); transition: right 0.3s; z-index: 101; }
             .nav-links.mobile-open { right: 0; }
             .hamburger { display: flex; }
-            .home-container { flex-direction: column; text-align: center; }
-            .home-image-wrapper { width: 150px; height: 150px; }
-            .home-text h1 { font-size: 2rem; }
-            .section { padding: 36px 16px; }
-            .skills-grid { grid-template-columns: 1fr; }
-            .projects-grid { grid-template-columns: 1fr; }
-            .certs-grid, .internships-grid { grid-template-columns: 1fr; }
-            .contact-container { grid-template-columns: 1fr; }
-            .tab-btn { padding: 8px 14px; font-size: 0.8rem; }
+            .home-card { flex-direction: column; text-align: center; padding: 26px 20px; gap: 22px; }
+            .home-image-wrapper { width: 144px; height: 144px; }
+            .hero-actions, .hero-socials { justify-content: center; }
+            .section { padding: 34px 16px; }
+            .highlights-section { padding: 4px 16px 20px; }
+            .highlights-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+            .projects-grid, .skills-grid, .certs-grid, .contact-container, .hire-grid { grid-template-columns: 1fr; }
+            .hire-me-float { display: none; }
+            .hire-panel { padding: 20px 16px; }
         }
-        
-/* =========================================
-   WHY SHOULD YOU HIRE ME - FLOATING CTA
-========================================= */
 
-.hire-me-float {
-    position: fixed;
-    right: 24px;
-    bottom: 82px;
-    z-index: 150;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    padding: 13px 20px;
-    border-radius: 50px;
-    color: #fff;
-    background: linear-gradient(120deg, #6757e8, #a855f7, #6757e8);
-    background-size: 200% 200%;
-    font-size: 0.85rem;
-    font-weight: 800;
-    letter-spacing: 0.1px;
-    box-shadow: 0 7px 25px rgba(103, 87, 232, 0.38);
-    animation: hireGradient 5s ease infinite,
-               hireFloat 3s ease-in-out infinite;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.hire-me-float:hover {
-    transform: translateY(-5px) scale(1.035);
-    box-shadow: 0 12px 32px rgba(103, 87, 232, 0.5);
-}
-
-.hire-me-float:focus-visible,
-.hire-close:focus-visible {
-    outline: 3px solid var(--accent);
-    outline-offset: 4px;
-}
-
-.hire-me-icon {
-    font-size: 1.15rem;
-}
-
-@keyframes hireGradient {
-    0%, 100% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-}
-
-@keyframes hireFloat {
-    0%, 100% { box-shadow: 0 7px 25px rgba(103,87,232,.35); }
-    50% { box-shadow: 0 9px 32px rgba(168,85,247,.55); }
-}
-
-/* Hire Me Popup */
-
-.hire-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 300;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    background: var(--modal-overlay);
-    backdrop-filter: blur(7px);
-    -webkit-backdrop-filter: blur(7px);
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity .35s ease, visibility .35s ease;
-}
-
-.hire-overlay.active {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-}
-
-.hire-panel {
-    position: relative;
-    width: 100%;
-    max-width: 680px;
-    max-height: 85vh;
-    overflow-y: auto;
-    padding: 30px;
-    border: 1px solid var(--border);
-    border-radius: 22px;
-    background: var(--card-bg);
-    color: var(--text-primary);
-    box-shadow: 0 25px 80px rgba(0,0,0,.3);
-    transform: translateY(35px) scale(.96);
-    opacity: 0;
-    transition: transform .4s cubic-bezier(.2,.8,.2,1),
-                opacity .35s ease;
-}
-
-.hire-overlay.active .hire-panel {
-    transform: translateY(0) scale(1);
-    opacity: 1;
-}
-
-.hire-panel-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding-bottom: 18px;
-    border-bottom: 1px solid var(--border);
-}
-
-.hire-panel-title {
-    font-size: 1.4rem;
-    font-weight: 800;
-    letter-spacing: -.5px;
-}
-
-.hire-panel-title span {
-    color: var(--accent);
-}
-
-.hire-close {
-    flex-shrink: 0;
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: var(--bg-tertiary);
-    color: var(--text-primary);
-    font-size: 1.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: .25s;
-}
-
-.hire-close:hover {
-    background: #ef4444;
-    color: #fff;
-    transform: rotate(90deg);
-}
-
-.hire-panel-content {
-    min-height: 200px;
-    padding-top: 24px;
-    color: var(--text-secondary);
-    line-height: 1.7;
-}
-
-.hire-placeholder {
-    min-height: 170px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 12px;
-    padding: 24px;
-    border: 1px dashed var(--border);
-    border-radius: 15px;
-    background: var(--bg-primary);
-}
-
-.hire-placeholder-icon {
-    font-size: 2.5rem;
-}
-
-.hire-placeholder strong {
-    color: var(--text-primary);
-    font-size: 1.05rem;
-}
-
-.hire-placeholder p {
-    font-size: .85rem;
-    max-width: 380px;
-}
-
-@media (max-width: 768px) {
-    .hire-me-float {
-        right: 14px;
-        bottom: 76px;
-        padding: 12px 15px;
-        font-size: .76rem;
-        gap: 7px;
-        max-width: calc(100vw - 28px);
-    }
-
-    .hire-panel {
-        padding: 21px 17px;
-        border-radius: 19px;
-        max-height: 82vh;
-    }
-
-    .hire-panel-title {
-        font-size: 1.15rem;
-    }
-
-    .hire-overlay {
-        padding: 12px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .hire-me-float {
-        animation: none;
-    }
-
-    .hire-panel,
-    .hire-overlay {
-        transition: none;
-    }
-}
-    /* Global responsive foundation */
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
-
-html {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
-    scroll-behavior: smooth;
-}
-
-body {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    margin: 0;
-    overflow-x: hidden;
-}
-
-img,
-video,
-iframe {
-    max-width: 100%;
-    height: auto;
-}
-
-.container,
-section,
-main,
-header,
-footer {
-    max-width: 100%;
-}
-
-@media (max-width: 768px) {
-    body {
-        font-size: 15px;
-    }
-
-    .container {
-        width: 100%;
-        max-width: 100%;
-        padding-left: 16px;
-        padding-right: 16px;
-    }
-
-    section {
-        width: 100%;
-        padding-left: 16px;
-        padding-right: 16px;
-    }
-
-    h1 {
-        font-size: clamp(28px, 8vw, 38px);
-        overflow-wrap: anywhere;
-    }
-
-    h2 {
-        font-size: clamp(22px, 6vw, 30px);
-    }
-
-    p,
-    a,
-    li {
-        overflow-wrap: anywhere;
-    }
-
-    /* Make common content layouts fit smaller screens */
-    .skills-container,
-    .projects-container,
-    .education-container,
-    .certifications-container,
-    .internship-container {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    /* Keep the hire button visible and within the screen */
-    .hire-me-float {
-        position: fixed;
-        right: 12px;
-        bottom: max(16px, env(safe-area-inset-bottom));
-        z-index: 200;
-        max-width: calc(100vw - 24px);
-        white-space: normal;
-        font-size: 13px;
-        padding: 12px 15px;
-    }
-
-    .hire-panel {
-        width: calc(100% - 24px);
-        max-width: 100%;
-        max-height: 85dvh;
-        overflow-y: auto;
-    }
-}
-        
-/* Hire Me popup content */
-.hire-content {
-    width: 100%;
-    min-width: 0;
-}
-
-.hire-intro {
-    text-align: center;
-    margin-bottom: 22px;
-}
-
-.hire-eyebrow {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    opacity: 0.7;
-    margin-bottom: 8px;
-}
-
-.hire-intro h2 {
-    font-size: clamp(23px, 4vw, 32px);
-    margin: 0 0 10px;
-}
-
-.hire-intro p,
-.hire-card p,
-.hire-closing p {
-    line-height: 1.6;
-    font-size: 14px;
-}
-
-.hire-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-}
-
-.hire-card {
-    min-width: 0;
-    padding: 17px;
-    border: 1px solid var(--border-color, rgba(128,128,128,.2));
-    border-radius: 14px;
-    background: var(--card-bg, rgba(128,128,128,.06));
-}
-
-.hire-number {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 800;
-    color: #9875ff;
-    margin-bottom: 7px;
-}
-
-.hire-card h3 {
-    font-size: 16px;
-    margin: 0 0 9px;
-}
-
-.hire-card p {
-    margin: 0 0 9px;
-}
-
-.hire-link {
-    display: inline-block;
-    margin-top: 5px;
-    font-size: 13px;
-    font-weight: 700;
-    color: #9875ff;
-    text-decoration: none;
-}
-
-.hire-link:hover {
-    text-decoration: underline;
-}
-
-.hire-closing {
-    margin-top: 16px;
-    padding: 17px;
-    border-radius: 14px;
-    text-align: center;
-    background: var(--card-bg, rgba(128,128,128,.08));
-}
-
-.hire-closing h3 {
-    margin: 0 0 7px;
-    font-size: 17px;
-}
-
-.hire-closing p {
-    margin: 0;
-}
-
-/* Tablet and mobile */
-@media (max-width: 768px) {
-    .hire-panel {
-        width: calc(100% - 24px);
-        max-width: 520px;
-        max-height: 88dvh;
-        padding: 18px;
-        overflow-y: auto;
-        overflow-x: hidden;
-        overscroll-behavior: contain;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .hire-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 10px;
-    }
-
-    .hire-card {
-        padding: 14px;
-    }
-
-    .hire-intro {
-        margin-bottom: 15px;
-    }
-
-    .hire-card p,
-    .hire-intro p,
-    .hire-closing p {
-        font-size: 13px;
-    }
-
-    .hire-card h3 {
-        font-size: 15px;
-    }
-}
-
-@media (max-width: 380px) {
-    .hire-panel {
-        width: calc(100% - 16px);
-        padding: 13px;
-    }
-
-    .hire-card {
-        padding: 12px;
-    }
-}
-
+        @media (prefers-reduced-motion: reduce) {
+            .hire-me-float { animation: none; }
+            * { transition-duration: 0.01ms !important; }
+        }
     </style>
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Hidden static form for Netlify Forms detection -->
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+        <input type="text" name="name">
+        <input type="email" name="email">
+        <textarea name="message"></textarea>
+        <input type="text" name="bot-field">
+    </form>
 
     <nav class="navbar" id="navbar" aria-label="Main navigation">
         <div class="nav-container">
             <a href="#home-section" class="nav-brand" id="nav-brand">Portfolio<span>.</span></a>
             <ul class="nav-links" id="nav-links" role="list"></ul>
             <div class="nav-actions">
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme"></button>
                 <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
                     <span></span><span></span><span></span>
                 </button>
@@ -737,667 +354,723 @@ footer {
     </nav>
 
     <main id="main-content">
-        <!-- Home Section -->
         <section class="section" id="home-section" aria-labelledby="home-heading"></section>
-
-        <!-- Resume Download -->
-        <div class="section" id="resume-section"></div>
-
-        <!-- Tabbed Sections -->
-        <div class="section" id="tabbed-section">
-            <div class="tab-buttons" id="tab-buttons">
-                <button class="tab-btn active" data-tab="skills">Skills & Experience</button>
-                <button class="tab-btn" data-tab="education">Education</button>
-                <button class="tab-btn" data-tab="projects">Projects</button>
-                <button class="tab-btn" data-tab="certificates">Certificates</button>
-                <button class="tab-btn" data-tab="internships">Internships</button>
-            </div>
-            <div class="tab-content-wrapper">
-                <section class="tab-pane active" id="skills-section" aria-labelledby="skills-heading"></section>
-                <section class="tab-pane" id="education-section" aria-labelledby="education-heading"></section>
-                <section class="tab-pane" id="projects-section" aria-labelledby="projects-heading"></section>
-                <section class="tab-pane" id="certificates-section" aria-labelledby="certificates-heading"></section>
-                <section class="tab-pane" id="internships-section" aria-labelledby="internships-heading"></section>
-            </div>
-        </div>
-
-        <!-- Contact Section -->
+        <section class="highlights-section" id="highlights-section" aria-label="Recruiter highlights"></section>
+        <section class="section" id="internships-section" aria-labelledby="internships-heading"></section>
+        <section class="section" id="projects-section" aria-labelledby="projects-heading"></section>
+        <section class="section" id="skills-section" aria-labelledby="skills-heading"></section>
+        <section class="section" id="certificates-section" aria-labelledby="certificates-heading"></section>
+        <section class="section" id="education-section" aria-labelledby="education-heading"></section>
         <section class="section" id="contact-section" aria-labelledby="contact-heading"></section>
     </main>
 
     <footer class="site-footer" id="site-footer"></footer>
 
-    <!-- Document Modal (for education memos) -->
-    <div class="modal-overlay" id="doc-modal-overlay" aria-hidden="true">
-        <div class="modal" id="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title">
-            <button class="modal-close" id="doc-modal-close" aria-label="Close">&times;</button>
-            <h3 id="doc-modal-title" style="font-weight:700;margin-bottom:12px;">Document Viewer</h3>
-            <div id="doc-viewer-container"></div>
-        </div>
-    </div>
-
     <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
-    
-<!-- Floating Why Hire Me Button -->
-<button
-    type="button"
-    class="hire-me-float"
-    id="hire-me-button"
-    aria-label="Discover why you should hire me"
-    aria-haspopup="dialog"
-    aria-controls="hire-me-overlay"
->
-    <span class="hire-me-icon">✨</span>
-    <span>Why Should You Hire Me?</span>
-</button>
 
-<!-- Why Hire Me Popup -->
-<div
-    class="hire-overlay"
-    id="hire-me-overlay"
-    aria-hidden="true"
->
-    <div
-        class="hire-panel"
-        id="hire-me-panel"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="hire-me-title"
-        tabindex="-1"
-    >
-        <div class="hire-panel-header">
-            <h2 class="hire-panel-title" id="hire-me-title">
-                Why Should You <span>Hire Me?</span>
-            </h2>
+    <button type="button" class="hire-me-float" id="hire-me-button" aria-label="Why should you hire me" aria-haspopup="dialog" aria-controls="hire-me-overlay">
+        <span>Why Hire Me?</span>
+    </button>
 
-            <button
-                type="button"
-                class="hire-close"
-                id="hire-me-close"
-                aria-label="Close popup"
-            >&times;</button>
+    <div class="hire-overlay" id="hire-me-overlay" aria-hidden="true">
+        <div class="hire-panel" id="hire-me-panel" role="dialog" aria-modal="true" aria-labelledby="hire-me-title" tabindex="-1">
+            <div class="hire-panel-header">
+                <h2 class="hire-panel-title" id="hire-me-title">Why Should You <span>Hire Me?</span></h2>
+                <button type="button" class="hire-close" id="hire-me-close" aria-label="Close dialog">&times;</button>
+            </div>
+            <div class="hire-panel-content">
+                <div class="hire-intro">
+                    <span class="hire-eyebrow">PROFILE SUMMARY · SOFTWARE DEVELOPMENT</span>
+                    <h3>Building Production Software. Solving Real Problems.</h3>
+                    <p>I bring hands-on internship and client delivery experience, strong academic consistency (8.1 CGPA in B.Tech AI &amp; ML, 9.63 CGPA in Diploma), and practical full-stack execution.</p>
+                </div>
+                <div class="hire-grid">
+                    <article class="hire-card">
+                        <span class="hire-number">01</span>
+                        <h4>Full-Stack Delivery</h4>
+                        <p>Built and deployed a full-stack MERN CRM platform (React, Express, MongoDB Atlas, JWT) with Vercel frontend and Render backend, plus a MySQL-backed LMS.</p>
+                    </article>
+                    <article class="hire-card">
+                        <span class="hire-number">02</span>
+                        <h4>Real Client Production Work</h4>
+                        <p>Developed the live APIS Healthcare website using Next.js and TypeScript—translating client requirements into SEO-optimized pages with structured data.</p>
+                        <a href="https://www.apishealthcare.co.in/" target="_blank" rel="noopener noreferrer" class="hire-link">Visit APIS Healthcare ↗</a>
+                    </article>
+                    <article class="hire-card">
+                        <span class="hire-number">03</span>
+                        <h4>Strong Problem Solving</h4>
+                        <p>Built an interactive DSA Trainer Sheet to track my 207-problem LeetCode target and consistently practice Data Structures &amp; Algorithms in Python and Java.</p>
+                    </article>
+                    <article class="hire-card">
+                        <span class="hire-number">04</span>
+                        <h4>Team-Ready Mindset</h4>
+                        <p>Completed 6 months of onsite IT training at SCCL (Govt PSU) plus two software internships—comfortable with Git workflows, client feedback, and fast onboarding.</p>
+                    </article>
+                </div>
+                <div class="hire-closing">
+                    <h4>Ready to Contribute from Day One</h4>
+                    <p>Open to Software Developer Internships and Entry-Level Full-Stack / SDE roles.</p>
+                </div>
+            </div>
         </div>
-
-        
-<div class="hire-panel-content">
-    <div class="hire-content">
-
-        <div class="hire-intro">
-            <span class="hire-eyebrow">MY PROFILE · SOFTWARE DEVELOPMENT</span>
-            <h3>Building Applications. Solving Problems.</h3>
-            <p>
-                I enjoy turning ideas into working applications.
-                I bring hands-on project experience, a practical
-                learning mindset, and genuine enthusiasm for
-                software engineering.
-            </p>
-        </div>
-
-        <div class="hire-grid">
-
-            <article class="hire-card">
-                <span class="hire-number">01</span>
-                <h3>Full-Stack Development</h3>
-                <p>
-                    Built and deployed a full-stack CRM platform
-                    using frontend technologies, backend services,
-                    and MongoDB. Hosted the frontend on Vercel
-                    and backend on Render.
-                </p>
-                <p>
-                    I understand frontend-backend communication,
-                    database integration, data flow, and API
-                    testing using Postman. I also use AI-assisted
-                    tools while learning and reviewing the
-                    underlying implementation.
-                </p>
-            </article>
-
-            <article class="hire-card">
-                <span class="hire-number">02</span>
-                <h3>Real-World Client Experience</h3>
-                <p>
-                    Played a major role in developing the
-                    APIS Healthcare website using TypeScript.
-                    Organized extensive client requirements
-                    into clear website sections and implemented
-                    changes based on feedback.
-                </p>
-                <p>
-                    Participated in client discussions, calls,
-                    and meetings. Also gained experience with
-                    GoDaddy domain management and website SEO.
-                </p>
-                <a href="https://apishealthcare.co.in/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="hire-link">
-                    Visit APIS Healthcare ↗
-                </a>
-            </article>
-
-            <article class="hire-card">
-                <span class="hire-number">03</span>
-                <h3>Personal Projects & Initiative</h3>
-                <p>
-                    Developed a DSA Trainer Sheet to organize
-                    and track my college target of 207 LeetCode
-                    problems. Built its interactive frontend
-                    using HTML, CSS, and JavaScript.
-                </p>
-                <p>
-                    I enjoy identifying problems, building
-                    useful tools, and developing applications
-                    beyond academic assignments.
-                </p>
-            </article>
-
-            <article class="hire-card">
-                <span class="hire-number">04</span>
-                <h3>My Developer Mindset</h3>
-                <p>
-                    I value problem-solving, clear communication,
-                    understanding requirements, accepting feedback,
-                    and continuously learning.
-                </p>
-                <p>
-                    I am eager to contribute to real projects,
-                    learn from experienced developers, and
-                    grow as a Software Engineer.
-                </p>
-            </article>
-
-        </div>
-
-        <div class="hire-closing">
-            <h3>Let's Build Something Meaningful Together.</h3>
-            <p>
-                I bring curiosity, initiative, practical experience,
-                and the determination to turn ideas into useful software.
-            </p>
-        </div>
-
     </div>
-</div>
-
-    </div>
-</div>
 
     <script>
         (function() {
+            const ICONS = {
+                external: '<svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
+                download: '<svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+                file: '<svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>',
+                github: '<svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>',
+                linkedin: '<svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>',
+                code: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
+                mail: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>',
+                phone: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
+                pin: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+                chat: '<svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>',
+                moon: '<svg class="icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
+                sun: '<svg class="icon-svg-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>',
+                sparkle: '<svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>',
+                award: '<svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>'
+            };
+
+            const SOCIAL_META = {
+                linkedin: { label: 'LinkedIn', icon: ICONS.linkedin },
+                github: { label: 'GitHub', icon: ICONS.github },
+                leetcode: { label: 'LeetCode', icon: ICONS.code },
+                whatsapp: { label: 'WhatsApp', icon: ICONS.chat }
+            };
+
             const navBrand = document.getElementById('nav-brand');
             const navLinks = document.getElementById('nav-links');
             const hamburger = document.getElementById('hamburger');
             const themeToggle = document.getElementById('theme-toggle');
             const backToTop = document.getElementById('back-to-top');
-            const docModalOverlay = document.getElementById('doc-modal-overlay');
-            const docModalClose = document.getElementById('doc-modal-close');
-            const docViewerContainer = document.getElementById('doc-viewer-container');
             const htmlElement = document.documentElement;
 
             const homeSection = document.getElementById('home-section');
-            const skillsSection = document.getElementById('skills-section');
-            const educationSection = document.getElementById('education-section');
-            const projectsSection = document.getElementById('projects-section');
-            const certificatesSection = document.getElementById('certificates-section');
-            const contactSection = document.getElementById('contact-section');
+            const highlightsSection = document.getElementById('highlights-section');
             const internshipsSection = document.getElementById('internships-section');
+            const projectsSection = document.getElementById('projects-section');
+            const skillsSection = document.getElementById('skills-section');
+            const certificatesSection = document.getElementById('certificates-section');
+            const educationSection = document.getElementById('education-section');
+            const contactSection = document.getElementById('contact-section');
             const footerEl = document.getElementById('site-footer');
-            const resumeSection = document.getElementById('resume-section');
-            const tabButtons = document.querySelectorAll('.tab-btn');
-            const tabPanes = document.querySelectorAll('.tab-pane');
 
-            const sectionMap = {
-                home: { id: 'home-section', label: 'Home', type: 'scroll' },
-                skills: { id: 'skills-section', label: 'Skills', tab: 'skills' },
-                education: { id: 'education-section', label: 'Education', tab: 'education' },
-                projects: { id: 'projects-section', label: 'Projects', tab: 'projects' },
-                certificates: { id: 'certificates-section', label: 'Certificates', tab: 'certificates' },
-                contact: { id: 'contact-section', label: 'Contact', type: 'scroll' },
-                internships: { id: 'internships-section', label: 'Internships', tab: 'internships' },
-            };
+            function esc(str) {
+                return String(str ?? '').replace(/[&<>"']/g, ch => ({
+                    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+                })[ch]);
+            }
 
-            let jsonData = null;
+            function normalizeUrl(url) {
+                if (!url) return '';
+                const trimmed = url.trim();
+                if (/^(https?:\/\/|mailto:|tel:|docs\/|images\/|#)/i.test(trimmed)) return trimmed;
+                return 'https://' + trimmed;
+            }
 
-            function placeholderSVG(w,h,t,bg='#e2e8f0',tc='#94a3b8') {
-                return 'data:image/svg+xml;base64,' + btoa(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><rect width="${w}" height="${h}" fill="${bg}"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Inter,system-ui" font-weight="700" fill="${tc}" font-size="${Math.min(w,h)*0.18}">${t}</text></svg>`);
+            function safeAssetUrl(path) {
+                return path ? encodeURI(path.trim()) : '';
             }
 
             async function fetchData() {
                 try {
                     const res = await fetch('data.json');
-                    if(!res.ok) throw new Error(`HTTP ${res.status}`);
-                    jsonData = await res.json();
-                    return jsonData;
-                } catch(e) {
-                    homeSection.innerHTML = `<div style="text-align:center;padding:60px"><h2 style="color:#ef4444;">⚠️ Could not load data.json</h2><p>${e.message}</p></div>`;
+                    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                    return await res.json();
+                } catch (e) {
+                    homeSection.innerHTML = `<div class="home-card" style="justify-content:center;text-align:center;"><div><h2 style="color:#ef4444;">Could not load portfolio data</h2><p style="margin-top:8px;color:var(--text-secondary);">${esc(e.message)}</p></div></div>`;
                     return null;
                 }
             }
-function renderResume(d) {
-    if(!d?.resume?.url) { resumeSection.style.display='none'; return; }
-    const r = d.resume;
-    resumeSection.innerHTML = `
-        <div class="resume-block">
-            <h3>My Resume</h3>
-            <div class="resume-buttons">
-                <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="resume-btn primary">
-                    📄 ${r.viewText||'View Resume'}
-                </a>
-                <a href="${r.url}" download class="resume-btn">
-                    ⬇ ${r.buttonText||'Download Resume'}
-                </a>
-            </div>
-        </div>`;
-}
+
             function renderHome(d) {
-                if(!d?.home) { homeSection.style.display='none'; return; }
+                if (!d?.home) { homeSection.style.display = 'none'; return; }
                 const h = d.home;
+                const r = d.resume;
+                const socials = d.contact?.socials || {};
+                const initial = esc((h.name || 'S').charAt(0).toUpperCase());
+
+                const socialButtons = Object.entries(socials).map(([key, url]) => {
+                    const meta = SOCIAL_META[key] || { label: key, icon: ICONS.external };
+                    return `<a href="${esc(normalizeUrl(url))}" target="_blank" rel="noopener noreferrer" class="hero-social-pill" aria-label="${esc(meta.label)} profile">${meta.icon}<span>${esc(meta.label)}</span></a>`;
+                }).join('');
+
+                const resumeBtns = r?.url ? `
+                    <a href="${esc(safeAssetUrl(r.url))}" target="_blank" rel="noopener noreferrer" class="btn-primary">${ICONS.file} ${esc(r.viewText || 'View Resume')} ${ICONS.external}</a>
+                    <a href="${esc(safeAssetUrl(r.url))}" download class="btn-secondary">${ICONS.download} ${esc(r.buttonText || 'Download Resume')}</a>
+                ` : '';
+
                 homeSection.innerHTML = `
-                    <div class="home-container">
+                    <div class="home-card">
                         <div class="home-image-wrapper">
-                            ${h.image ? `<img src="${h.image}" alt="${h.name}" width="180" height="180" onerror="this.parentElement.innerHTML='<div class=\\'home-image-fallback\\'>${(h.name||'?').charAt(0).toUpperCase()}</div>'">` : `<div class="home-image-fallback">${(h.name||'?').charAt(0).toUpperCase()}</div>`}
+                            ${h.image
+                                ? `<img src="${esc(safeAssetUrl(h.image))}" alt="${esc(h.name)}" width="185" height="185" decoding="async">`
+                                : `<div class="home-image-fallback">${initial}</div>`}
                         </div>
                         <div class="home-text">
-                            <p class="greeting">Hello, I'm</p>
-                            <h1>${h.name||''}</h1>
-                            <p class="role">${h.role||''}</p>
-                            <p class="description">${h.description||''}</p>
-                            <a href="#contact-section" class="home-cta">Get In Touch</a>
+                            ${h.availability ? `<div class="availability-pill"><span class="availability-dot" aria-hidden="true"></span><span>${esc(h.availability)}</span></div>` : ''}
+                            <h1 id="home-heading">${esc(h.name)}</h1>
+                            <p class="role">${esc(h.role)}</p>
+                            <p class="description">${esc(h.description)}</p>
+                            <div class="hero-actions">
+                                ${resumeBtns}
+                                <button type="button" class="btn-ghost" id="hero-hire-trigger">${ICONS.sparkle} Why Hire Me?</button>
+                                <a href="#contact-section" class="btn-secondary">${ICONS.mail} Contact</a>
+                            </div>
+                            ${socialButtons ? `<div class="hero-socials">${socialButtons}</div>` : ''}
                         </div>
                     </div>`;
-                navBrand.innerHTML = `${h.name?.split(' ')[0]||'Portfolio'}<span>.</span>`;
-                document.title = `${h.name||'Portfolio'} | ${h.role||''}`;
-            }
 
-            function renderResume(d) {
-                if(!d?.resume?.url) { resumeSection.style.display='none'; return; }
-                const r = d.resume;
-                resumeSection.innerHTML = `
-                    <div class="resume-block">
-                        <h3>My Resume</h3>
-                        <div class="resume-buttons">
-                            <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="resume-btn primary">📄 ${r.viewText||'View Resume'}</a>
-                            <a href="${r.url}" download class="resume-btn">⬇ ${r.buttonText||'Download Resume'}</a>
-                        </div>
-                    </div>`;
-            }
-
-            function renderSkills(d) {
-                if(!d?.skills?.length) { skillsSection.innerHTML = ''; return; }
-                const cards = d.skills.map(s=>`
-                    <div class="skill-card">
-                        <div class="skill-card-header"><span class="skill-card-title">${s.title}</span></div>
-                        <p class="skill-description">${s.description||''}</p>
-                        ${s.technologies?.length ? `<div class="skill-tech-tags">${s.technologies.map(t=>`<span class="skill-tech-tag">${t}</span>`).join('')}</div>` : ''}
-                    </div>
-                `).join('');
-                skillsSection.innerHTML = `<div class="section-header"><h2 id="skills-heading">Skills & Expertise</h2></div><div class="skills-grid">${cards}</div>`;
-            }
-
-            function renderEducation(d) {
-                if(!d?.education?.length) { educationSection.innerHTML = ''; return; }
-                const items = d.education.map(e=>`
-                    <div class="timeline-item">
-                        <p class="timeline-degree">${e.degree||''}</p>
-                        <p class="timeline-institution">${e.institution||''}</p>
-                        <span class="timeline-year">${e.year||''}</span>
-                        <p class="timeline-desc">${e.description||''}</p>
-                        ${e.document ? `<a href="${e.document.url}" target="_blank" rel="noopener noreferrer" class="memo-btn">📄 ${e.document.title||'View'}</a>` : ''}
-                    </div>
-                `).join('');
-                educationSection.innerHTML = `<div class="section-header"><h2 id="education-heading">Education</h2></div><div class="timeline">${items}</div>`;
-                
-            }
-
-            function renderProjects(d) {
-                if(!d?.projects?.length) { projectsSection.innerHTML = ''; return; }
-                const cards = d.projects.map(p=>{
-                    const tagsHTML = Array.isArray(p.technologies) ? p.technologies.map(t=>`<span class="project-tag">${t}</span>`).join('') : '';
-                    const githubBtn = p.github ? `<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="project-btn github">🐙 GitHub</a>` : '';
-                    const liveBtn = p.live ? `<a href="${p.live}" target="_blank" rel="noopener noreferrer" class="project-btn live">🚀 Live Demo</a>` : '';
-                    const durationHTML = p.duration ? `<span class="project-duration">⏱ ${p.duration}</span>` : '';
-                    return `
-                        <div class="project-card">
-                            <div class="project-card-image">
-                                ${p.image ? `<img src="${p.image}" alt="${p.title}" width="600" height="400" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\\'img-fallback\\'>📁</div>'">` : '<div class="img-fallback">📁</div>'}
-                            </div>
-                            <div class="project-card-body">
-                                <h3>${p.title}</h3>
-                                <p>${p.description||''}</p>
-                                ${durationHTML}
-                                ${tagsHTML ? `<div class="project-tags">${tagsHTML}</div>` : ''}
-                                ${ (githubBtn || liveBtn) ? `<div class="project-links">${githubBtn}${liveBtn}</div>` : '' }
-                            </div>
-                        </div>`;
-                }).join('');
-                projectsSection.innerHTML = `<div class="section-header"><h2 id="projects-heading">Projects</h2></div><div class="projects-grid">${cards}</div>`;
-            }
-
-            function renderCertificates(d) {
-                if(!d?.certificates) { certificatesSection.innerHTML = ''; return; }
-                const featured = Array.isArray(d.certificates.featured) ? d.certificates.featured : [];
-                const others = Array.isArray(d.certificates.others) ? d.certificates.others : [];
-                const allCerts = [...featured, ...others];
-                if(!allCerts.length) { certificatesSection.innerHTML = ''; return; }
-                const cards = allCerts.map((c, index)=>`
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            ${c.icon ? `<img src="${c.icon}" alt="${c.name}" width="46" height="46" onerror="this.parentElement.innerHTML='<div class=\\\\'icon-fallback\\\\'>${(c.name||'C').charAt(0)}</div>'">` : `<div class="icon-fallback">${(c.name||'C').charAt(0)}</div>`}
-                        </div>
-                        <div class="cert-info">
-                            <h4>${c.name||''}</h4>
-                            <span class="cert-platform">${c.platform||''}</span>
-                            <div><span class="cert-date">📅 ${c.date||''}</span>${c.code?`<span class="cert-code">${c.code}</span>`:''}</div>
-                            <p class="cert-desc">${c.description||''}</p>
-                            <div class="cert-actions">
-                                <button type="button" class="cert-view-btn" data-cert-index="${index}">👁 View Certificate</button>
-                                ${c.link?`<a href="${c.link}" target="_blank" rel="noopener" class="cert-verify-link">🔗 Verify</a>`:''}
-                            </div>
-                        </div>
-                    </div>
-                `).join('');
-                certificatesSection.innerHTML = `<div class="section-header"><h2 id="certificates-heading">Certificates</h2></div><div class="certs-grid">${cards}</div>`;
-                certificatesSection.querySelectorAll('.cert-view-btn').forEach(button => {
-                    button.addEventListener('click', () => {
-                        const cert = allCerts[Number(button.dataset.certIndex)];
-                        openDocModal(cert.file || cert.certificate || '', cert.name || 'Certificate');
+                const img = homeSection.querySelector('.home-image-wrapper img');
+                if (img) {
+                    img.addEventListener('error', () => {
+                        img.parentElement.innerHTML = `<div class="home-image-fallback">${initial}</div>`;
                     });
-                });
+                }
+
+                const heroHireBtn = document.getElementById('hero-hire-trigger');
+                if (heroHireBtn) heroHireBtn.addEventListener('click', openHireModal);
+
+                navBrand.innerHTML = `${esc(h.name?.split(' ')[0] || 'Portfolio')}<span>.</span>`;
+                document.title = `${h.name || 'Portfolio'} | ${h.role || 'Software Developer'}`;
+            }
+
+            function renderHighlights(d) {
+                const internshipCount = Array.isArray(d?.internships) ? d.internships.length : 0;
+                const projectCount = Array.isArray(d?.projects) ? d.projects.length : 0;
+                const certCount = (d?.certificates?.featured?.length || 0) + (d?.certificates?.others?.length || 0);
+
+                highlightsSection.innerHTML = `
+                    <div class="highlights-grid">
+                        <div class="highlight-card">
+                            <span class="highlight-value">${internshipCount}</span>
+                            <span class="highlight-label">Internships Completed</span>
+                            <span class="highlight-sub">Govt PSU (SCCL) &amp; Software Dev</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-value">${projectCount}+</span>
+                            <span class="highlight-label">Deployed Projects</span>
+                            <span class="highlight-sub">Next.js Client Site, MERN &amp; Python</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-value">${certCount}</span>
+                            <span class="highlight-label">Verified Certifications</span>
+                            <span class="highlight-sub">Microsoft Azure, AWS &amp; Cisco</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-value">8.1 / 9.63</span>
+                            <span class="highlight-label">Academic CGPA</span>
+                            <span class="highlight-sub">B.Tech (AI &amp; ML) / Diploma CS</span>
+                        </div>
+                    </div>`;
             }
 
             function renderInternships(d) {
                 const internships = Array.isArray(d?.internships) ? d.internships : [];
-                if (!internships.length) {
-                    internshipsSection.innerHTML = `
-                        <div class="section-header"><h2 id="internships-heading">Internships</h2></div>
-                        <div class="empty-state">Internship details will appear here. Add your internship entries to the <strong>internships</strong> array in <code>data.json</code>.</div>`;
-                    return;
-                }
+                if (!internships.length) { internshipsSection.style.display = 'none'; return; }
+
                 const cards = internships.map(item => `
                     <article class="internship-card">
-                        <h3>${item.role || item.title || 'Internship'}</h3>
-                        <div class="internship-company">${item.company || ''}</div>
-                        <div class="internship-meta">${[item.duration, item.location].filter(Boolean).join(' • ')}</div>
-                        <p>${item.description || ''}</p>
+                        <h3>${esc(item.role || item.title || 'Internship')}</h3>
+                        <div class="internship-company">${esc(item.company || '')}</div>
+                        <div class="internship-meta">${esc([item.duration, item.location].filter(Boolean).join(' • '))}</div>
+                        <p>${esc(item.description || '')}</p>
                         ${Array.isArray(item.technologies) && item.technologies.length
-                            ? `<div class="internship-tags">${item.technologies.map(tag => `<span class="internship-tag">${tag}</span>`).join('')}</div>` : ''}
-                        ${item.certificate ? `<div style="margin-top:14px"><button type="button" class="cert-view-btn internship-view-btn" data-file="${item.certificate}" data-title="${item.role || item.title || 'Internship'} Certificate">👁 View Certificate</button></div>` : ''}
+                            ? `<div class="internship-tags">${item.technologies.map(tag => `<span class="internship-tag">${esc(tag)}</span>`).join('')}</div>`
+                            : ''}
+                        ${item.certificate
+                            ? `<div class="internship-actions"><a href="${esc(safeAssetUrl(item.certificate))}" target="_blank" rel="noopener noreferrer" class="cert-view-btn">${ICONS.award} View Certificate ${ICONS.external}</a></div>`
+                            : ''}
                     </article>
                 `).join('');
-                internshipsSection.innerHTML = `<div class="section-header"><h2 id="internships-heading">Internships</h2></div><div class="internships-grid">${cards}</div>`;
-                internshipsSection.querySelectorAll('.internship-view-btn').forEach(button => {
-                    button.addEventListener('click', () => openDocModal(button.dataset.file, button.dataset.title));
-                });
+
+                internshipsSection.innerHTML = `
+                    <div class="section-header">
+                        <span class="section-eyebrow">Experience</span>
+                        <h2 id="internships-heading">Internships &amp; Training</h2>
+                        <p class="section-subtitle">Hands-on industry, government PSU, and full-stack software development experience.</p>
+                    </div>
+                    <div class="internships-grid">${cards}</div>`;
+            }
+
+            function renderProjects(d) {
+                const projects = Array.isArray(d?.projects) ? d.projects : [];
+                if (!projects.length) { projectsSection.style.display = 'none'; return; }
+
+                const categories = ['All', ...new Set(projects.map(p => p.category).filter(Boolean))];
+                let activeCategory = 'All';
+
+                function drawProjects() {
+                    const filtered = activeCategory === 'All'
+                        ? projects
+                        : projects.filter(p => p.category === activeCategory);
+
+                    const cards = filtered.map((p, idx) => {
+                        const isFeatured = activeCategory === 'All' && idx === 0 && p.featured;
+                        const tagsHTML = Array.isArray(p.technologies)
+                            ? p.technologies.map(t => `<span class="project-tag">${esc(t)}</span>`).join('')
+                            : '';
+                        const githubBtn = p.github
+                            ? `<a href="${esc(normalizeUrl(p.github))}" target="_blank" rel="noopener noreferrer" class="project-btn github">${ICONS.github} GitHub</a>`
+                            : '';
+                        const liveBtn = p.live
+                            ? `<a href="${esc(normalizeUrl(p.live))}" target="_blank" rel="noopener noreferrer" class="project-btn live">Live Demo ${ICONS.external}</a>`
+                            : '';
+
+                        return `
+                            <article class="project-card${isFeatured ? ' featured' : ''}">
+                                <div class="project-card-image">
+                                    ${p.badge ? `<span class="project-badge">${esc(p.badge)}</span>` : ''}
+                                    ${p.image
+                                        ? `<img src="${esc(safeAssetUrl(p.image))}" alt="${esc(p.title)}" loading="lazy" decoding="async">`
+                                        : '<div class="img-fallback">App</div>'}
+                                </div>
+                                <div class="project-card-body">
+                                    <h3>${esc(p.title)}</h3>
+                                    <p>${esc(p.description || '')}</p>
+                                    ${tagsHTML ? `<div class="project-tags">${tagsHTML}</div>` : ''}
+                                    ${(githubBtn || liveBtn) ? `<div class="project-links">${liveBtn}${githubBtn}</div>` : ''}
+                                </div>
+                            </article>`;
+                    }).join('');
+
+                    const pills = categories.map(cat => {
+                        const count = cat === 'All' ? projects.length : projects.filter(p => p.category === cat).length;
+                        return `<button type="button" class="filter-pill${cat === activeCategory ? ' active' : ''}" data-category="${esc(cat)}">${esc(cat)} (${count})</button>`;
+                    }).join('');
+
+                    projectsSection.innerHTML = `
+                        <div class="section-header">
+                            <span class="section-eyebrow">Portfolio</span>
+                            <h2 id="projects-heading">Featured Projects</h2>
+                            <p class="section-subtitle">Production client websites, full-stack applications, and data-driven platforms with live demos and source code.</p>
+                        </div>
+                        <div class="filter-bar">${pills}</div>
+                        <div class="projects-grid">${cards}</div>`;
+
+                    projectsSection.querySelectorAll('.project-card-image img').forEach(img => {
+                        img.addEventListener('error', () => {
+                            img.parentElement.innerHTML = '<div class="img-fallback">Preview</div>';
+                        });
+                    });
+
+                    projectsSection.querySelectorAll('.filter-pill').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            activeCategory = btn.dataset.category;
+                            drawProjects();
+                        });
+                    });
+                }
+
+                drawProjects();
+            }
+
+            function renderSkills(d) {
+                if (!d?.skills?.length) { skillsSection.style.display = 'none'; return; }
+                const cards = d.skills.map(s => `
+                    <div class="skill-card">
+                        <span class="skill-card-title">${esc(s.title)}</span>
+                        <p class="skill-description">${esc(s.description || '')}</p>
+                        ${s.technologies?.length
+                            ? `<div class="skill-tech-tags">${s.technologies.map(t => `<span class="skill-tech-tag">${esc(t)}</span>`).join('')}</div>`
+                            : ''}
+                    </div>
+                `).join('');
+
+                skillsSection.innerHTML = `
+                    <div class="section-header">
+                        <span class="section-eyebrow">Capabilities</span>
+                        <h2 id="skills-heading">Technical Skills</h2>
+                    </div>
+                    <div class="skills-grid">${cards}</div>`;
+            }
+
+            function renderCertificates(d) {
+                if (!d?.certificates) { certificatesSection.style.display = 'none'; return; }
+                const featured = Array.isArray(d.certificates.featured) ? d.certificates.featured : [];
+                const others = Array.isArray(d.certificates.others) ? d.certificates.others : [];
+                const allCerts = [...featured, ...others];
+                if (!allCerts.length) { certificatesSection.style.display = 'none'; return; }
+
+                let filter = 'all';
+
+                function drawCerts() {
+                    const list = filter === 'featured' ? featured : allCerts;
+                    const cards = list.map(c => {
+                        const certFile = c.file || c.certificate || '';
+                        const initial = esc((c.name || 'C').charAt(0).toUpperCase());
+                        return `
+                            <article class="cert-card">
+                                <div class="cert-icon">
+                                    ${c.icon
+                                        ? `<img src="${esc(safeAssetUrl(c.icon))}" alt="${esc(c.platform || c.name)}" width="46" height="46" data-fallback="${initial}">`
+                                        : `<div class="icon-fallback">${initial}</div>`}
+                                </div>
+                                <div class="cert-info">
+                                    <h4>${esc(c.name || '')}</h4>
+                                    <span class="cert-platform">${esc(c.platform || '')}</span>
+                                    <div class="cert-meta-row">
+                                        ${c.date ? `<span class="cert-date">${esc(c.date)}</span>` : ''}
+                                        ${c.code ? `<span class="cert-code">${esc(c.code)}</span>` : ''}
+                                    </div>
+                                    <p class="cert-desc">${esc(c.description || '')}</p>
+                                    <div class="cert-actions">
+                                        ${certFile
+                                            ? `<a href="${esc(safeAssetUrl(certFile))}" target="_blank" rel="noopener noreferrer" class="cert-view-btn">${ICONS.file} View Certificate ${ICONS.external}</a>`
+                                            : ''}
+                                        ${c.link
+                                            ? `<a href="${esc(normalizeUrl(c.link))}" target="_blank" rel="noopener noreferrer" class="cert-verify-link">Verify Credential ${ICONS.external}</a>`
+                                            : ''}
+                                    </div>
+                                </div>
+                            </article>`;
+                    }).join('');
+
+                    certificatesSection.innerHTML = `
+                        <div class="section-header">
+                            <span class="section-eyebrow">Credentials</span>
+                            <h2 id="certificates-heading">Certifications</h2>
+                            <p class="section-subtitle">Click any certificate to open it directly in a new tab or verify the credential online.</p>
+                        </div>
+                        ${others.length ? `
+                            <div class="filter-bar">
+                                <button type="button" class="filter-pill${filter === 'all' ? ' active' : ''}" data-cert-filter="all">All Certificates (${allCerts.length})</button>
+                                <button type="button" class="filter-pill${filter === 'featured' ? ' active' : ''}" data-cert-filter="featured">Featured (${featured.length})</button>
+                            </div>
+                        ` : ''}
+                        <div class="certs-grid">${cards}</div>`;
+
+                    certificatesSection.querySelectorAll('.cert-icon img').forEach(img => {
+                        img.addEventListener('error', () => {
+                            img.parentElement.innerHTML = `<div class="icon-fallback">${esc(img.dataset.fallback || 'C')}</div>`;
+                        });
+                    });
+
+                    certificatesSection.querySelectorAll('[data-cert-filter]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            filter = btn.dataset.certFilter;
+                            drawCerts();
+                        });
+                    });
+                }
+
+                drawCerts();
+            }
+
+            function renderEducation(d) {
+                if (!d?.education?.length) { educationSection.style.display = 'none'; return; }
+                const items = d.education.map(e => `
+                    <div class="timeline-item">
+                        <p class="timeline-degree">${esc(e.degree || '')}</p>
+                        <p class="timeline-institution">${esc(e.institution || '')}</p>
+                        <span class="timeline-year">${esc(e.year || '')}</span>
+                        <p class="timeline-desc">${esc(e.description || '')}</p>
+                        ${e.document?.url
+                            ? `<a href="${esc(safeAssetUrl(e.document.url))}" target="_blank" rel="noopener noreferrer" class="memo-btn">${ICONS.file} ${esc(e.document.title || 'View Document')} ${ICONS.external}</a>`
+                            : ''}
+                    </div>
+                `).join('');
+
+                educationSection.innerHTML = `
+                    <div class="section-header">
+                        <span class="section-eyebrow">Academic Background</span>
+                        <h2 id="education-heading">Education</h2>
+                    </div>
+                    <div class="timeline">${items}</div>`;
             }
 
             function renderContact(d) {
-                if(!d?.contact) { contactSection.style.display='none'; return; }
-                const c=d.contact; const socials=c.socials||{};
-                const icons={whatsapp:'💬',instagram:'📸',linkedin:'💼',github:'🐙',leetcode:'🧩'};
-                const socialLinks = Object.entries(socials).map(([p,u])=>`<a href="${u||'#'}" class="social-link" target="_blank" rel="noopener" title="${p}">${icons[p]||'🔗'}</a>`).join('');
+                if (!d?.contact) { contactSection.style.display = 'none'; return; }
+                const c = d.contact;
+                const socials = c.socials || {};
+                const socialLinks = Object.entries(socials).map(([key, url]) => {
+                    const meta = SOCIAL_META[key] || { label: key, icon: ICONS.external };
+                    return `<a href="${esc(normalizeUrl(url))}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="${esc(meta.label)}">${meta.icon}<span>${esc(meta.label)}</span></a>`;
+                }).join('');
+
+                const phoneHref = c.phone ? 'tel:' + c.phone.replace(/[^+\d]/g, '') : '#';
+
                 contactSection.innerHTML = `
-                    <div class="section-header"><h2 id="contact-heading">Contact</h2></div>
+                    <div class="section-header">
+                        <span class="section-eyebrow">Let's Connect</span>
+                        <h2 id="contact-heading">Contact Me</h2>
+                        <p class="section-subtitle">Available for Software Developer internships, entry-level roles, and technical interviews.</p>
+                    </div>
                     <div class="contact-container">
                         <div class="contact-info-card">
-                            <h3>Get In Touch</h3>
-                            <div class="contact-detail"><span class="detail-icon">📧</span><span>${c.email||''}</span></div>
-                            <div class="contact-detail"><span class="detail-icon">📞</span><span>${c.phone||''}</span></div>
-                            <div class="contact-detail"><span class="detail-icon">📍</span><span>${c.location||''}</span></div>
-                            ${socialLinks?`<div class="social-links">${socialLinks}</div>`:''}
+                            <h3>Direct Contact</h3>
+                            <div class="contact-detail">
+                                <span class="detail-icon" aria-hidden="true">${ICONS.mail}</span>
+                                <a href="mailto:${esc(c.email || '')}">${esc(c.email || '')}</a>
+                                ${c.email ? `<button type="button" class="copy-email-btn" id="copy-email-btn">Copy</button>` : ''}
+                            </div>
+                            <div class="contact-detail">
+                                <span class="detail-icon" aria-hidden="true">${ICONS.phone}</span>
+                                <a href="${esc(phoneHref)}">${esc(c.phone || '')}</a>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="detail-icon" aria-hidden="true">${ICONS.pin}</span>
+                                <span>${esc(c.location || '')}</span>
+                            </div>
+                            ${socialLinks ? `<div class="social-links">${socialLinks}</div>` : ''}
                         </div>
                         <div class="contact-form-card">
                             <h3>Send a Message</h3>
-                            <form onsubmit="event.preventDefault();alert('📬 Message sent!');this.reset();">
-                                <div class="form-group"><label>Name</label><input type="text" required></div>
-                                <div class="form-group"><label>Email</label><input type="email" required></div>
-                                <div class="form-group"><label>Message</label><textarea rows="4" required></textarea></div>
-                                <button type="submit" class="submit-btn">Send ✉️</button>
+                            <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                                <input type="hidden" name="form-name" value="contact">
+                                <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+                                <div class="form-group">
+                                    <label for="contact-name">Name</label>
+                                    <input id="contact-name" name="name" type="text" placeholder="Recruiter / Hiring Manager Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email</label>
+                                    <input id="contact-email" name="email" type="email" placeholder="name@company.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-message">Message</label>
+                                    <textarea id="contact-message" name="message" rows="4" placeholder="Role details, interview availability, or message..." required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn" id="contact-submit-btn">${ICONS.mail} Send Message</button>
+                                <div class="form-status" id="contact-form-status" role="status" aria-live="polite"></div>
                             </form>
                         </div>
                     </div>`;
+
+                const copyBtn = document.getElementById('copy-email-btn');
+                if (copyBtn && c.email) {
+                    copyBtn.addEventListener('click', async () => {
+                        try {
+                            await navigator.clipboard.writeText(c.email);
+                            copyBtn.textContent = 'Copied!';
+                            setTimeout(() => { copyBtn.textContent = 'Copy'; }, 2000);
+                        } catch {
+                            copyBtn.textContent = 'Email selected';
+                        }
+                    });
+                }
+
+                const form = document.getElementById('contact-form');
+                const submitBtn = document.getElementById('contact-submit-btn');
+                const statusEl = document.getElementById('contact-form-status');
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    statusEl.className = 'form-status';
+                    statusEl.textContent = '';
+                    submitBtn.disabled = true;
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.textContent = 'Sending...';
+
+                    try {
+                        const formData = new FormData(form);
+                        const res = await fetch('/', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                            body: new URLSearchParams(formData).toString()
+                        });
+                        if (!res.ok) throw new Error('Submission failed');
+                        statusEl.className = 'form-status success';
+                        statusEl.textContent = 'Thank you! Your message has been sent successfully.';
+                        form.reset();
+                    } catch {
+                        statusEl.className = 'form-status error';
+                        statusEl.innerHTML = `Could not submit via form here. Please email directly at <a href="mailto:${esc(c.email)}" style="text-decoration:underline;">${esc(c.email)}</a>.`;
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalText;
+                    }
+                });
             }
 
             function renderFooter(d) {
-                const home=d?.home||{}; const contact=d?.contact||{}; const socials=contact.socials||{};
-                const icons={whatsapp:'💬',linkedin:'💼',github:'🐙',leetcode:'🧩'};
-                const links = Object.entries(socials).map(([p,u])=>`<a href="${u||'#'}" target="_blank" rel="noopener" title="${p}">${icons[p]||'🔗'}</a>`).join('');
+                const home = d?.home || {};
+                const socials = d?.contact?.socials || {};
+                const links = Object.entries(socials).map(([key, url]) => {
+                    const meta = SOCIAL_META[key] || { label: key, icon: ICONS.external };
+                    return `<a href="${esc(normalizeUrl(url))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(meta.label)}" title="${esc(meta.label)}">${meta.icon}</a>`;
+                }).join('');
+
                 footerEl.innerHTML = `
                     <div class="footer-container">
-                        <p class="footer-name">${home.name||'Portfolio'}</p>
-                        ${links?`<div class="footer-socials">${links}</div>`:''}
-                        <p class="footer-copy">&copy; ${new Date().getFullYear()} ${home.name||'Portfolio'}. All rights reserved.</p>
+                        <p class="footer-name">${esc(home.name || 'Portfolio')}</p>
+                        ${links ? `<div class="footer-socials">${links}</div>` : ''}
+                        <p class="footer-copy">&copy; ${new Date().getFullYear()} ${esc(home.name || 'Portfolio')}. All rights reserved.</p>
                     </div>`;
             }
 
-            function switchTab(tabName) {
-                tabButtons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
-                tabPanes.forEach(pane => {
-                    pane.classList.toggle('active', pane.id === `${tabName}-section`);
-                });
-                // update nav active state if needed
-                navLinks.querySelectorAll('a').forEach(a => a.classList.remove('active'));
-                const navItem = Array.from(navLinks.querySelectorAll('a')).find(a => a.getAttribute('href') === `#${tabName}-section`);
-                if(navItem) navItem.classList.add('active');
-            }
-
             function buildNav(d) {
-                const show = [];
-                if(d?.home) show.push('home');
-                if(d?.skills?.length) show.push('skills');
-                if(d?.education?.length) show.push('education');
-                if(d?.projects?.length) show.push('projects');
-                if(d?.certificates && (d.certificates.featured?.length||d.certificates.others?.length)) show.push('certificates');
-                if(d?.internships?.length) show.push('internships');
-                if(d?.contact) show.push('contact');
+                const sections = [
+                    { id: 'home-section', label: 'Home', show: Boolean(d?.home) },
+                    { id: 'internships-section', label: 'Experience', show: Boolean(d?.internships?.length) },
+                    { id: 'projects-section', label: 'Projects', show: Boolean(d?.projects?.length) },
+                    { id: 'skills-section', label: 'Skills', show: Boolean(d?.skills?.length) },
+                    { id: 'certificates-section', label: 'Certificates', show: Boolean(d?.certificates && (d.certificates.featured?.length || d.certificates.others?.length)) },
+                    { id: 'education-section', label: 'Education', show: Boolean(d?.education?.length) },
+                    { id: 'contact-section', label: 'Contact', show: Boolean(d?.contact) }
+                ];
 
                 const frag = document.createDocumentFragment();
-                show.forEach(key => {
-                    const sec = sectionMap[key];
+                sections.filter(s => s.show).forEach(sec => {
                     const a = document.createElement('a');
                     a.href = `#${sec.id}`;
                     a.textContent = sec.label;
                     a.addEventListener('click', (e) => {
                         e.preventDefault();
-                        if(sec.type === 'scroll') {
-                            document.querySelector(sec.id)?.scrollIntoView({ behavior: 'smooth' });
-                        } else if(sec.tab) {
-                            switchTab(sec.tab);
-                            document.getElementById('tabbed-section').scrollIntoView({ behavior: 'smooth' });
-                        }
+                        document.getElementById(sec.id)?.scrollIntoView({ behavior: 'smooth' });
                         navLinks.classList.remove('mobile-open');
                         hamburger.classList.remove('active');
-                        hamburger.setAttribute('aria-expanded','false');
+                        hamburger.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
                     });
                     frag.appendChild(a);
                 });
+
                 navLinks.innerHTML = '';
                 navLinks.appendChild(frag);
-            }
 
-            function openDocModal(url, title) {
-                document.getElementById('doc-modal-title').textContent = title || 'Document';
-                const isPDF = url?.toLowerCase().split('?')[0].endsWith('.pdf');
-                const isImage = /\.(png|jpe?g|webp)$/i.test(url || '');
-                if (!url) {
-                    docViewerContainer.innerHTML = `<div class="viewer-note">The certificate preview file has not been added yet. Add its relative path to the certificate's <code>file</code> field in <code>data.json</code> (for example, <code>docs/my-certificate.pdf</code>), then this popup will display it here.</div>`;
-                } else if(isPDF) {
-                    docViewerContainer.innerHTML = `<iframe src="${url}" class="document-viewer" title="Document preview"></iframe><a href="${url}" download class="document-download">⬇ Download PDF</a>`;
-                } else if(isImage) {
-                    docViewerContainer.innerHTML = `<img src="${url}" class="certificate-image-viewer" alt="${title || 'Certificate'}"><a href="${url}" target="_blank" rel="noopener" class="document-download">↗ Open original</a>`;
-                } else {
-                    docViewerContainer.innerHTML = `<p class="viewer-note">Preview is available for PDF and image files. Open the file in a new tab instead.</p><a href="${url}" target="_blank" rel="noopener" class="document-download">🔗 Open Document</a>`;
+                if ('IntersectionObserver' in window) {
+                    const navAnchors = Array.from(navLinks.querySelectorAll('a'));
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                const targetHref = `#${entry.target.id}`;
+                                navAnchors.forEach(link => link.classList.toggle('active', link.getAttribute('href') === targetHref));
+                            }
+                        });
+                    }, { rootMargin: '-25% 0px -60% 0px' });
+
+                    sections.filter(s => s.show).forEach(sec => {
+                        const el = document.getElementById(sec.id);
+                        if (el) observer.observe(el);
+                    });
                 }
-                docModalOverlay.classList.add('active');
-                docModalOverlay.setAttribute('aria-hidden','false');
+            }
+
+            /* Why Should You Hire Me Modal */
+            const hireButton = document.getElementById('hire-me-button');
+            const hireOverlay = document.getElementById('hire-me-overlay');
+            const hirePanel = document.getElementById('hire-me-panel');
+            const hireClose = document.getElementById('hire-me-close');
+            let previousHireFocus = null;
+
+            function openHireModal() {
+                previousHireFocus = document.activeElement;
+                navLinks.classList.remove('mobile-open');
+                hamburger.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+
+                hireOverlay.classList.add('active');
+                hireOverlay.setAttribute('aria-hidden', 'false');
+                document.body.classList.add('modal-open');
                 document.body.style.overflow = 'hidden';
+                hireClose.focus();
             }
 
-            function closeDocModal() {
-                docModalOverlay.classList.remove('active');
-                docModalOverlay.setAttribute('aria-hidden','true');
-                docViewerContainer.innerHTML = '';
+            function closeHireModal() {
+                if (!hireOverlay.classList.contains('active')) return;
+                hireOverlay.classList.remove('active');
+                hireOverlay.setAttribute('aria-hidden', 'true');
+                document.body.classList.remove('modal-open');
                 document.body.style.overflow = '';
+                if (previousHireFocus && previousHireFocus.isConnected) {
+                    previousHireFocus.focus();
+                }
             }
-            docModalClose.addEventListener('click', closeDocModal);
-            docModalOverlay.addEventListener('click', (e)=>{ if(e.target===docModalOverlay) closeDocModal(); });
-            document.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && docModalOverlay.classList.contains('active')) closeDocModal(); });
-            
-/* =========================================
-   WHY SHOULD YOU HIRE ME - FUNCTIONALITY
-========================================= */
 
-const hireButton = document.getElementById('hire-me-button');
-const hireOverlay = document.getElementById('hire-me-overlay');
-const hirePanel = document.getElementById('hire-me-panel');
-const hireClose = document.getElementById('hire-me-close');
+            hireButton.addEventListener('click', openHireModal);
+            hireClose.addEventListener('click', closeHireModal);
+            hireOverlay.addEventListener('click', (event) => {
+                if (event.target === hireOverlay) closeHireModal();
+            });
 
-let previousHireFocus = null;
-let previousHireOverflow = '';
-
-function openHireModal() {
-    previousHireFocus = document.activeElement;
-    previousHireOverflow = document.body.style.overflow;
-
-    // Close mobile navigation if it is open
-    navLinks.classList.remove('mobile-open');
-    hamburger.classList.remove('active');
-    hamburger.setAttribute('aria-expanded', 'false');
-
-    hireOverlay.classList.add('active');
-    hireOverlay.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-
-    hireClose.focus();
-}
-
-function closeHireModal() {
-    if (!hireOverlay.classList.contains('active')) return;
-
-    hireOverlay.classList.remove('active');
-    hireOverlay.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = previousHireOverflow;
-
-    if (previousHireFocus && previousHireFocus.isConnected) {
-        previousHireFocus.focus();
-    }
-}
-
-hireButton.addEventListener('click', openHireModal);
-
-hireClose.addEventListener('click', closeHireModal);
-
-// Close when clicking outside the popup
-hireOverlay.addEventListener('click', (event) => {
-    if (event.target === hireOverlay) {
-        closeHireModal();
-    }
-});
-
-// Close with Escape and keep keyboard focus inside the dialog
-document.addEventListener('keydown', (event) => {
-    if (!hireOverlay.classList.contains('active')) return;
-
-    if (event.key === 'Escape') {
-        event.preventDefault();
-        closeHireModal();
-        return;
-    }
-
-    if (event.key === 'Tab') {
-        const focusable = hirePanel.querySelectorAll(
-            'button:not([disabled]), a[href], input:not([disabled]), ' +
-            'textarea:not([disabled]), select:not([disabled]), ' +
-            '[tabindex]:not([tabindex="-1"])'
-        );
-
-        const elements = Array.from(focusable);
-        if (!elements.length) {
-            event.preventDefault();
-            hirePanel.focus();
-            return;
-        }
-
-        const first = elements[0];
-        const last = elements[elements.length - 1];
-
-        if (event.shiftKey && document.activeElement === first) {
-            event.preventDefault();
-            last.focus();
-        } else if (
-            !event.shiftKey &&
-            document.activeElement === last
-        ) {
-            event.preventDefault();
-            first.focus();
-        }
-    }
-});
+            document.addEventListener('keydown', (event) => {
+                if (!hireOverlay.classList.contains('active')) return;
+                if (event.key === 'Escape') {
+                    event.preventDefault();
+                    closeHireModal();
+                    return;
+                }
+                if (event.key === 'Tab') {
+                    const elements = Array.from(hirePanel.querySelectorAll('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'));
+                    if (!elements.length) return;
+                    const first = elements[0];
+                    const last = elements[elements.length - 1];
+                    if (event.shiftKey && document.activeElement === first) {
+                        event.preventDefault();
+                        last.focus();
+                    } else if (!event.shiftKey && document.activeElement === last) {
+                        event.preventDefault();
+                        first.focus();
+                    }
+                }
+            });
 
             function setupTheme() {
                 const saved = localStorage.getItem('portfolio-theme');
-                if(saved==='dark') { htmlElement.setAttribute('data-theme','dark'); themeToggle.textContent='☀️'; }
-                else { htmlElement.setAttribute('data-theme','light'); themeToggle.textContent='🌙'; }
-                themeToggle.addEventListener('click', ()=>{
-                    const cur = htmlElement.getAttribute('data-theme');
-                    const next = cur==='dark'?'light':'dark';
+                const isDark = saved === 'dark';
+                htmlElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+                themeToggle.innerHTML = isDark ? ICONS.sun : ICONS.moon;
+
+                themeToggle.addEventListener('click', () => {
+                    const next = htmlElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
                     htmlElement.setAttribute('data-theme', next);
                     localStorage.setItem('portfolio-theme', next);
-                    themeToggle.textContent = next==='dark'?'☀️':'🌙';
+                    themeToggle.innerHTML = next === 'dark' ? ICONS.sun : ICONS.moon;
                 });
             }
 
             function setupMobileMenu() {
-                hamburger.addEventListener('click', ()=>{
+                hamburger.addEventListener('click', () => {
                     const isOpen = navLinks.classList.toggle('mobile-open');
                     hamburger.classList.toggle('active');
-                    hamburger.setAttribute('aria-expanded', isOpen);
-                    document.body.style.overflow = isOpen?'hidden':'';
+                    hamburger.setAttribute('aria-expanded', String(isOpen));
+                    document.body.style.overflow = isOpen ? 'hidden' : '';
                 });
-                document.addEventListener('click', (e)=>{
-                    if(navLinks.classList.contains('mobile-open') && !navLinks.contains(e.target) && !hamburger.contains(e.target)) {
+                document.addEventListener('click', (e) => {
+                    if (navLinks.classList.contains('mobile-open') && !navLinks.contains(e.target) && !hamburger.contains(e.target)) {
                         navLinks.classList.remove('mobile-open');
                         hamburger.classList.remove('active');
-                        hamburger.setAttribute('aria-expanded','false');
+                        hamburger.setAttribute('aria-expanded', 'false');
                         document.body.style.overflow = '';
                     }
                 });
             }
 
             function setupBackToTop() {
-                window.addEventListener('scroll', ()=>{ backToTop.classList.toggle('visible', window.scrollY>500); });
-                backToTop.addEventListener('click', ()=>{ window.scrollTo({top:0,behavior:'smooth'}); });
+                window.addEventListener('scroll', () => {
+                    backToTop.classList.toggle('visible', window.scrollY > 500);
+                }, { passive: true });
+                backToTop.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
             }
-
-            // Initialize tabs
-            tabButtons.forEach(btn => {
-                btn.addEventListener('click', () => switchTab(btn.dataset.tab));
-            });
 
             async function init() {
                 setupTheme();
                 setupMobileMenu();
                 setupBackToTop();
                 const data = await fetchData();
-                if(!data) return;
+                if (!data) return;
                 renderHome(data);
-                renderResume(data);
-                renderSkills(data);
-                renderEducation(data);
-                renderProjects(data);
-                renderCertificates(data);
+                renderHighlights(data);
                 renderInternships(data);
+                renderProjects(data);
+                renderSkills(data);
+                renderCertificates(data);
+                renderEducation(data);
                 renderContact(data);
                 renderFooter(data);
                 buildNav(data);
-                // Activate initial tab from hash or default
-                const hash = window.location.hash.replace('#', '').replace('-section','');
-                if(hash && sectionMap[hash]?.tab) {
-                    switchTab(sectionMap[hash].tab);
-                } else {
-                    switchTab('skills');
+
+                if (window.location.hash) {
+                    const target = document.getElementById(window.location.hash.slice(1));
+                    if (target) target.scrollIntoView();
                 }
             }
+
             init();
         })();
     </script>
