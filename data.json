@@ -120,6 +120,27 @@
       "live": "https://www.apishealthcare.co.in"
     },
     {
+  "title": "DSA Arena 207 — Daily Coding Challenge Hub",
+  "badge": "Full-Stack Production",
+  "category": "Full-Stack",
+  "featured": true,
+  "image": "images/DSA.png",
+  "description": "Full-stack 207-problem, 92-day Data Structures & Algorithms challenge platform built with React, Node.js, Express, and MongoDB. Features daily streaks with streak freezes, a 92-day consistency heatmap, built-in focus solve timer, XP/ranks/achievement badges, spaced repetition revision queue, solution & code notes drawer, public leaderboard, dark/light themes, and JWT cookie authentication.",
+  "technologies": [
+    "React",
+    "Vite",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Recharts",
+    "JWT Auth",
+    "Vercel",
+    "Render"
+  ],
+  "github": "https://github.com/saikrishna1235/saikrishna1235-207-DSA-Challange-3rd-year-1st-sem",
+  "live": "https://dsa-gamma-seven.vercel.app"
+},
+    {
       "title": "Manufacturing CRM System",
       "badge": "Full-Stack MERN",
       "category": "Full-Stack",
