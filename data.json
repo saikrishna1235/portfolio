@@ -342,6 +342,28 @@
         "HTML & CSS"
       ],
       "certificate": "docs/Python-Fullstack-Virtual-Internship-Certificate.pdf"
-    }
+    },
+    {
+  "role": "Machine Learning & Data Science Intern",
+  "company": "EduSkills Academy",
+  "duration": "8 Weeks",
+  "location": "Remote",
+  "description": "Successfully completed an 8-week internship program in Machine Learning and Data Science. Gained hands-on experience in Python, NumPy, Pandas, data visualization, Scikit-learn, supervised and unsupervised learning, feature engineering, model evaluation, NLP, SQL, Flask deployment, Power BI dashboards, ensemble methods, and MLOps. Completed a capstone project on Customer Sentiment Analysis and Reporting for E-commerce.",
+  "technologies": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Seaborn",
+    "Scikit-learn",
+    "Machine Learning",
+    "Natural Language Processing",
+    "SQL",
+    "Flask",
+    "Power BI",
+    "MLOps"
+  ],
+  "certificate": "docs/machine-learning-data-science-certificate.pdf"
+}
   ]
 }
